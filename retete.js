@@ -1209,8 +1209,8 @@ const retete = [
       "1 cană lapte",
       "Aproape 1 cană ulei",
       "50 g cacao",
-      "Praf de copt după greutatea făinii și dozajul de pe plic (în caiet, 2 pachete)",
-      "2 pachete praf de copt",
+      "Esențe",
+      "Praf de copt (în caiet: 2 pachete)",
       "2 căni făină"
     ],
     "completari": [
@@ -1221,7 +1221,8 @@ const retete = [
         "Dozajul prafului de copt, Dr. Oetker",
         "https://www.oetker.ro/produsele/p/praf-de-copt"
       ]
-    ]
+    ],
+    "nota": "Pentru un plic de azi, verifică dozajul indicat pe ambalaj pentru greutatea celor două căni de făină."
   },
   {
     "id": "crema-de-lamaie-cu-lapte",
@@ -2615,7 +2616,7 @@ const retete = [
     ],
     "ingrediente": [
       "3 kg făină",
-      "300 g Korent [grafie din caiet]",
+      "300 g Korent",
       "600 g zahăr",
       "20 g sare",
       "200 g drojdie",
@@ -2630,7 +2631,14 @@ const retete = [
       "Esență"
     ],
     "completari": [
-      "Pentru umplutură, bate albușurile cu zahărul și încorporează nuca măcinată, pesmetul, cacaua și esența. Cantitatea de lichid pentru aluat și ingredientul notat „Korent” rămân de lămurit înainte de frământare."
+      "Pentru umplutură, bate albușurile cu zahărul și încorporează nuca măcinată, pesmetul, cacaua și esența."
+    ],
+    "nota": "Korent este un amestec de brutărie pentru aluaturi dospite. Cele 300 g la 3 kg de făină corespund proporției de 10% din rețeta producătorului. Varianta exactă de Korent și cantitatea de lichid folosită de Marcela rămân de confirmat.",
+    "repere": [
+      [
+        "Cozonac cu nucă și mac, Zeelandia",
+        "https://www.zeelandia.ro/retete/panificatie-patiserie/cozonac-nuca-mac"
+      ]
     ]
   },
   {
