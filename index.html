@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rețetele cu care ne-ai adunat la masă.">
+  <title>Secretele Marcelei</title>
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shopyxz.github.io/secretele-marcelei/">
+  <meta property="og:image" content="https://shopyxz.github.io/secretele-marcelei/pagini/p-06.jpg">
+  <meta property="og:image:alt" content="O pagină scrisă de mână din caietul Marcelei">
+  <meta property="og:title" content="Secretele Marcelei">
+  <meta property="og:description" content="Rețetele cu care ne-ai adunat la masă.">
+  <link rel="stylesheet" href="stil.css">
+  <script defer src="retete.js"></script>
+  <script defer src="caiet.js"></script>
+</head>
+<body>
+  <header class="bara">
+    <a class="marca" href="#">Secretele Marcelei</a>
+    <nav aria-label="Cuprins">
+      <a href="#retete">Rețete</a>
+      <a href="#pagini">Caietul original</a>
+    </nav>
+  </header>
+  <main class="caiet">
+    <section class="coperta" aria-labelledby="coperta-titlu">
+      <div>
+        <h1 id="coperta-titlu">Secretele<br><em>Marcelei</em></h1>
+        <p class="dedicatie">Rețetele cu care ne-ai adunat la masă.</p>
+        <a class="eticheta" href="#retete">Deschide caietul</a>
+      </div>
+      <figure>
+        <a href="#pagina-6" aria-label="Vezi rețeta originală de fursecuri cu vișine">
+          <img src="pagini/p-06.jpg" alt="Fotografie din caietul Marcelei, cu rețeta de fursecuri cu vișine" width="1050" height="1400">
+        </a>
+        <figcaption><a href="#pagina-6">Vezi rețeta originală</a></figcaption>
+      </figure>
+    </section>
+    <section id="retete" class="sectiune" aria-labelledby="retete-titlu">
+      <h2 id="retete-titlu">Rețete</h2>
+      <div class="unelte">
+        <label for="cautare">Caută în rețete</label>
+        <input id="cautare" type="search" placeholder="De exemplu, mere" autocomplete="off">
+        <fieldset>
+          <legend>Categorie</legend>
+          <div id="categorii"></div>
+        </fieldset>
+      </div>
+      <p id="rezultat" role="status" class="rezultat"></p>
+      <ul id="lista" class="lista"></ul>
+      <noscript>Poți răsfoi fotografiile din folderul pagini. Pentru căutare și transcrieri, activează JavaScript.</noscript>
+    </section>
+    <section id="pagini" class="sectiune arhiva" aria-labelledby="pagini-titlu">
+      <h2 id="pagini-titlu">Caietul original</h2>
+      <p>Fotografiile din cele trei PDF-uri, în ordinea din fiecare fișier.</p>
+      <div id="index-pagini"></div>
+    </section>
+  </main>
+  <dialog id="fisa" aria-labelledby="fisa-titlu">
+    <div class="bara-fisei">
+      <button type="button" id="inchide">Închide</button>
+    </div>
+    <div id="continut-fisa"></div>
+  </dialog>
+</body>
+</html>

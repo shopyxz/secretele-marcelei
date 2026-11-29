@@ -1,0 +1,194 @@
+@font-face {
+  font-family: Caveat;
+  src: url("fonturi/Caveat.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --cerneala: #223666;
+  --rosu: #8c3f3e;
+  --hartie: #f8efd9;
+  --margine: clamp(20px, 5vw, 73px);
+  font-family: Caveat, "Segoe Print", cursive;
+  font-size: 100%;
+  color: var(--cerneala);
+  background: #e7dcc4;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; color: inherit; }
+a { color: inherit; text-underline-offset: .2em; }
+a:hover { color: var(--rosu); }
+:focus-visible { outline: 2px solid var(--rosu); outline-offset: 4px; }
+h1, h2, h3, p, figure { margin: 0; }
+button { cursor: pointer; }
+img { display: block; max-inline-size: 100%; height: auto; }
+
+.bara {
+  width: min(1080px, calc(100% - 32px));
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  padding: 14px 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.bara nav { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.marca { color: var(--rosu); text-decoration: none; font-size: 1.65rem; }
+
+.caiet {
+  width: min(1080px, calc(100% - 32px));
+  margin: 0 auto 44px;
+  border: 1px solid #c6b28d;
+  border-radius: 5px 13px 10px 3px;
+  box-shadow: 3px 5px 0 #f6ebd2, 5px 7px 0 #bfa985, 10px 17px 30px #43301a25;
+  background:
+    linear-gradient(90deg, transparent calc(var(--margine) - 1px), #b8606277 var(--margine), #b8606277 calc(var(--margine) + 1px), transparent calc(var(--margine) + 2px)),
+    repeating-linear-gradient(to bottom, transparent 0 32px, #849abb55 32px 33px),
+    linear-gradient(105deg, #e8d8b8 0, var(--hartie) 11%, #fbf1da 67%, #f3e4c6);
+}
+
+.coperta, .sectiune {
+  padding: clamp(27px, 5vw, 65px) clamp(14px, 6vw, 74px) clamp(32px, 6vw, 72px) calc(var(--margine) + clamp(12px, 4vw, 51px));
+}
+
+.coperta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .7fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 60px);
+  min-height: 540px;
+}
+
+.semnatura { color: var(--rosu); font-size: clamp(1.35rem, 3vw, 2rem); font-weight: 700; }
+h1 { font-size: clamp(4rem, 10vw, 8.5rem); font-weight: 700; line-height: .84; margin: 22px 0; letter-spacing: -.04em; }
+h1 em { color: var(--rosu); font-style: normal; }
+.dedicatie { font-size: clamp(1.45rem, 3vw, 2.25rem); line-height: 1.15; margin-bottom: 25px; }
+
+.eticheta {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff5df;
+  background: var(--cerneala);
+  padding: 5px 18px 8px;
+  font-size: 1.55rem;
+  border-radius: 4px 8px 5px 8px;
+  transform: rotate(-2deg);
+}
+.eticheta:hover { color: #fff5df; background: var(--rosu); }
+
+.coperta figure {
+  background: #fffaeb;
+  outline: 1px solid #b6a27f;
+  padding: 10px 10px 5px;
+  box-shadow: 4px 7px 12px #49391d38;
+  transform: rotate(3deg);
+  position: relative;
+}
+.coperta figure::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 30%;
+  width: 40%;
+  height: 25px;
+  transform: rotate(-6deg);
+  background: #d4b67ca6;
+  pointer-events: none;
+}
+.coperta img { width: 100%; aspect-ratio: 4 / 4.7; object-fit: cover; object-position: center 53%; }
+figcaption { font-size: 1.35rem; text-align: center; }
+
+.sectiune { border-top: 1px solid #8c3f3e55; scroll-margin: 12px; }
+h2 { font-size: clamp(2.6rem, 5.6vw, 4.55rem); line-height: .95; margin-bottom: 20px; }
+h3 { font-size: 2.15rem; margin-top: 24px; }
+.sectiune p, .unelte { font-size: 1.45rem; }
+.unelte label { display: block; font-weight: 700; }
+.unelte input {
+  background: #fff9ebce;
+  width: min(100%, 440px);
+  border: 1px solid #978360;
+  border-radius: 4px;
+  padding: 5px 12px;
+}
+.unelte input::placeholder { color: #595b68; }
+fieldset { border: 0; padding: 0; margin: 12px 0 0; }
+legend { padding: 0; font-weight: 700; }
+#categorii, .surse, .rasfoire { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+button {
+  background: #faf0db;
+  border: 1px solid #978360;
+  border-radius: 4px 8px 5px 8px;
+  padding: 4px 13px;
+}
+button[aria-pressed="true"] { background: var(--cerneala); color: #fff5df; border-color: var(--cerneala); }
+button:hover { border-color: var(--rosu); }
+.rezultat { margin-top: 20px; }
+.lista { list-style: none; padding: 0; margin: 0; }
+.lista li { border-bottom: 1px dashed #59648f66; }
+.lista a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 12px;
+  padding: 6px 0;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  text-decoration: none;
+  font-weight: 700;
+}
+.lista a:hover { text-decoration: underline; }
+.categorie { font-size: 1.3rem; font-weight: 400; }
+
+.index-pagini {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(49px, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+.index-pagini a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border: 1px solid #8c3f3e71;
+  border-radius: 3px;
+  background: #fffae98c;
+  text-decoration: none;
+  font-size: 1.55rem;
+}
+.index-pagini a:hover { background: #fffae9; border-color: var(--rosu); }
+
+dialog {
+  width: min(720px, calc(100% - 24px));
+  max-height: calc(100% - 32px);
+  overflow: auto;
+  border: 1px solid #978360;
+  border-radius: 5px 12px 7px 4px;
+  padding: 0 clamp(16px, 5vw, 44px) 28px;
+  background: repeating-linear-gradient(to bottom, #faf0db 0 32px, #d1cbd0 32px 33px);
+  color: var(--cerneala);
+  font-size: clamp(1.4rem, 3vw, 1.65rem);
+  line-height: 1.25;
+}
+dialog::backdrop { background: #2d2419a8; }
+.bara-fisei { position: sticky; top: 0; display: flex; justify-content: end; padding: 10px 0; }
+dialog ul, dialog ol { margin: 6px 0 14px; padding-left: 1.2em; }
+dialog li { padding-bottom: 4px; }
+.nota { margin-top: 16px; padding: 8px 12px; border-left: 2px solid var(--rosu); background: #f2e1be; }
+.surse { margin-top: 18px; }
+.scan { width: 100%; margin-top: 12px; }
+
+@media (max-width: 650px) {
+  .coperta { grid-template-columns: 1fr; min-height: 0; }
+  .coperta figure { width: min(86%, 330px); margin: 8px auto 0; }
+  .bara { padding: 8px 0; }
+  .bara nav { gap: 5px 16px; }
+}
