@@ -8,7 +8,7 @@ const retete = [
       1
     ],
     "ingrediente": [
-      "3 pachete de gelatină de 10 g (sau 6 pachete de 5 g)",
+      "30 g gelatină pudră (3 plicuri de 10 g sau 6 de 5 g)",
       "1 cutie de compot de ananas",
       "3 ouă",
       "250 g zahăr",
@@ -21,7 +21,23 @@ const retete = [
       "Jumătate din cantitatea de frișcă se amestecă cu albușurile spumă și cu gelatina călduță, altfel nu se va omogeniza. În caz că se va răci, se încălzește din nou.",
       "Într-o cratiță de 3 kg se pun bucățile de ananas și se toarnă compoziția. Se dă la frigider până se răcește. Se dă decor."
     ],
-    "nota": "Cele două cifre de la gelatină sunt îngroșate în caiet. Le-am citit ca 3 și 6."
+    "nota": "Cele două cifre sunt îngroșate în caiet. Ambele variante de ambalaj duc la 30 g. Este o doză plauzibilă pentru un tort ferm. Cantitatea de zeamă din compot influențează textura.",
+    "completari": [
+      "Pentru gelatina pudră de azi, folosește zeamă rece de compot pentru hidratare, în cantitatea indicată pe plic. Păstrează restul zemii pentru gălbenușuri.",
+      "Încălzește gălbenușurile cu cele 100 g de zahăr și zeama rămasă pe baie de abur până când crema îmbracă lingura. Ia de pe foc și dizolvă gelatina hidratată în crema caldă.",
+      "Folosește albușuri pasteurizate potrivite pentru bătut. Când crema a ajuns la temperatura camerei și încă se poate turna, încorporează spuma și jumătate din frișca bătută. Răcește tortul peste noapte și ornează cu frișca rămasă."
+    ],
+    "titluCompletari": "Variantă de preparare cu gelatină pudră de azi",
+    "repere": [
+      [
+        "Gelatină albă, Dr. Oetker",
+        "https://www.oetker.ro/produsele/p/gelatina-alba"
+      ],
+      [
+        "Tort Diplomat cu fructe, JamilaCuisine",
+        "https://jamilacuisine.ro/tort-diplomat-cu-fructe-de-padure-fara-coacere-reteta-video/"
+      ]
+    ]
   },
   {
     "id": "tort-diplomat-varianta",
@@ -37,7 +53,12 @@ const retete = [
       "3 cutii de ananas",
       "Aprox. 3,5 kg frișcă"
     ],
-    "nota": "Am interpretat „3,500 frișcă” drept aproximativ 3,5 kg, după proporțiile acestei variante. Caietul dă doar ingredientele."
+    "nota": "Am interpretat „3,500 frișcă” drept aproximativ 3,5 kg, după proporțiile acestei variante. Caietul dă doar ingredientele.",
+    "completari": [
+      "Scurge ananasul și bate frișca rece. Hidratează gelatina conform plicului. Cele 100 g de apă din caiet pot fi insuficiente pentru unele produse.",
+      "Dizolvă zahărul în cele 250 g de apă, apoi toarnă siropul treptat peste ouăle bătute. Încălzește pe baie de abur, amestecând până când crema îmbracă lingura. Ia de pe foc și dizolvă gelatina în crema caldă.",
+      "Lasă să ajungă la temperatura camerei, încorporează frișca și adaugă ananasul. Repartizează în forme și ține la frigider peste noapte."
+    ]
   },
   {
     "id": "pasca-cu-smantana",
@@ -75,6 +96,10 @@ const retete = [
       "1 castron brânză de oi",
       "1 pic drojdie",
       "Făină cât cuprinde"
+    ],
+    "completari": [
+      "Desfă drojdia în lapte călduț. Frământă brânza rasă cu oul, untura, laptele și făina adăugată treptat până când aluatul se poate întinde. Lasă-l acoperit să se destindă.",
+      "Întinde o foaie, taie bastonașe și coace-le la 180 °C până se rumenesc pe margini."
     ]
   },
   {
@@ -93,6 +118,10 @@ const retete = [
       "Condiment pentru drob",
       "Mărar",
       "2 cepe undite, date pe mașină"
+    ],
+    "completari": [
+      "Înmoaie pâinea în apă și stoarce-o. Amestec-o cu carnea, ouăle crude, ceapa, condimentele și verdeața.",
+      "Pune jumătate în forma de chec, așază ouăle fierte și curățate în șir și acoperă cu restul compoziției. Coace la 180 °C până când carnea atinge 71 °C în centru. Lasă rulada să se așeze înainte de feliere."
     ]
   },
   {
@@ -112,6 +141,10 @@ const retete = [
       "1 praf de copt",
       "150 ml ulei",
       "250 g făină"
+    ],
+    "completari": [
+      "Taie șunca și măslinele, rade cașcavalul și gătește ciupercile până scade zeama. Răcește-le.",
+      "Bate ouăle cu vinul și uleiul, încorporează făina cu praful de copt, apoi umplutura. Coace în forma tapetată la 175 °C până când în mijloc nu mai rămâne aluat crud."
     ]
   },
   {
@@ -231,6 +264,9 @@ const retete = [
       "Bați albușurile spumă, apoi adaugi treptat zahărul. Pui nuca, amestecând cu lingura.",
       "Pui cu lingurița pe tava unsă cu puțin ulei.",
       "Le umpli cu Finetti și dai marginea pe unde se vede crema prin nucă."
+    ],
+    "completari": [
+      "După modelare, coace grămăjoarele la foc mic până se desprind ușor de pe hârtia de copt. Răcește-le înainte de umplere."
     ]
   },
   {
@@ -254,7 +290,10 @@ const retete = [
     "preparare": [
       "Ceapa și salamul se undesc. Se pune jumătate din compoziție, iar ceapa și salamul se pun la mijloc."
     ],
-    "nota": "Iaurtul și smântâna sunt măsurate probabil cu lingura, după „L” și proporțiile rețetei. Finalul primei notițe ajunge la marginea fotografiei."
+    "nota": "Iaurtul și smântâna sunt măsurate probabil cu lingura, după „L” și proporțiile rețetei. Finalul primei notițe ajunge la marginea fotografiei.",
+    "completari": [
+      "Bate ouăle cu iaurtul, smântâna și uleiul. Adaugă făina, praful de copt și sarea. După ce ai pus umplutura la mijloc, acoper-o cu restul aluatului. Coace la 175 °C până când centrul este copt."
+    ]
   },
   {
     "id": "nuci",
@@ -268,13 +307,17 @@ const retete = [
       "500 g untură",
       "10 linguri de zahăr",
       "Esență",
-      "1 l amoniac",
+      "Amoniu alimentar (în caiet „1 l amoniac”, probabil o linguriță)",
       "Pentru cremă: 150 g nuci",
       "50 g cacao",
       "Zahăr după gust",
       "Unt"
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate.",
+    "completari": [
+      "Din lista aluatului lipsește făina. Pentru o probă, adaug-o treptat la ouă, zahăr, untură și esență până poți modela biluțe. Dozează amoniul alimentar conform plicului, după greutatea făinii.",
+      "Coace biluțele în forma de nuci și răcește cojile. Freacă untul cu zahărul, cacaua și nuca măcinată. Umple cojile și unește-le două câte două."
+    ]
   },
   {
     "id": "chec-cu-nuci-si-cacao",
@@ -288,7 +331,7 @@ const retete = [
       "250 ml ulei",
       "2 căni zahăr",
       "2 căni lapte",
-      "2 l bicarbonat",
+      "Bicarbonat (în caiet „2 l bicarbonat”, probabil două lingurițe)",
       "3 căni făină",
       "Nuci",
       "Cacao",
@@ -366,10 +409,14 @@ const retete = [
       "300 g brânză",
       "200 g cașcaval",
       "Drojdie cât o nucă",
-      "250 + 250 margarină și untură",
+      "250 g margarină și 250 g untură (grame deduse din varianta de sărățele)",
       "2 ouă",
       "1 pahar lapte (sau smântână)",
       "Făină cât cuprinde"
+    ],
+    "completari": [
+      "Desfă drojdia în lapte călduț. Frământă cu ouăle, brânza, grăsimile moi și făina adăugată treptat. Lasă aluatul acoperit până devine pufos.",
+      "Întinde-l, taie triunghiuri, pune cașcaval ras la bază și rulează. Coace la 180 °C până se rumenesc ușor."
     ]
   },
   {
@@ -466,7 +513,10 @@ const retete = [
     "preparare": [
       "Toate ingredientele fără făină se bat cu telul și se lasă la crescut."
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate.",
+    "completari": [
+      "Adaugă făina treptat, împarte aluatul în două și încorporează cacaua într-o jumătate. După dospire, întinde foi egale, suprapune culorile, taie triunghiuri și rulează. Lasă cornulețele să crească puțin în tavă și coace la 180 °C până se colorează ușor partea albă."
+    ]
   },
   {
     "id": "salata-cu-piept-de-pui",
@@ -486,6 +536,9 @@ const retete = [
     ],
     "preparare": [
       "Ceapa se taie peștișor și se opărește în apă cu oțet."
+    ],
+    "completari": [
+      "Gătește pieptul de pui, răcește-l și taie-l cubulețe. Scurge ceapa opărită, ciupercile și gogoșarii. Taie legumele și amestecă-le cu puiul și maioneza. Păstrează la frigider."
     ]
   },
   {
@@ -504,6 +557,9 @@ const retete = [
     ],
     "preparare": [
       "Legumele se pun în apă fierbinte."
+    ],
+    "completari": [
+      "Fierbe legumele conform ambalajului, scurge-le și răcește-le. Desfă tonul scurs în bucăți și amestecă-l cu legumele și maioneza. Adaugă roșiile și castraveții înainte de servire."
     ]
   },
   {
@@ -521,7 +577,10 @@ const retete = [
       "Apă, menționată în paranteză",
       "30 g cacao"
     ],
-    "nota": "La 30 g, ingredientul „cacao” e vizibil în Rețete adiacente."
+    "nota": "La 30 g, ingredientul „cacao” e vizibil în Rețete adiacente.",
+    "completari": [
+      "Bate ouăle cu zahărul până când lasă o urmă la suprafață. Încorporează făina cernută. Pentru foile brune cerne și cacaua. Întinde subțire pe hârtie de copt și coace la 180 °C până când foaia revine la o apăsare ușoară."
+    ]
   },
   {
     "id": "ecler-100-de-bucati",
@@ -537,6 +596,11 @@ const retete = [
       "900 g făină",
       "Sare",
       "20 ouă"
+    ],
+    "completari": [
+      "Cealaltă fișă de eclere din caiet dă, pentru porție dublă, 800 g apă și 400 g ulei la aceleași 900 g făină. Poți folosi aceste greutăți în locul paharelor.",
+      "Fierbe apa cu uleiul și sarea. Toarnă făina dintr-odată și amestecă pe foc până când aluatul se strânge într-o bilă. Lasă-l să se răcorească.",
+      "Adaugă ouăle treptat. Oprește-te când aluatul cade greu de pe spatulă în formă de V. Formează bastonașe și coace la 190 °C până devin rumene și ferme."
     ]
   },
   {
@@ -578,6 +642,10 @@ const retete = [
       "Arome",
       "650–700 g făină",
       "Praf de copt"
+    ],
+    "completari": [
+      "Freacă margarina moale cu zahărul. Adaugă treptat ouăle cântărite fără coajă, aromele și făina cu praful de copt. Începe cu măsura mai mică de făină.",
+      "Așază porții mici în tavă, cu spațiu între ele. Coace la 175 °C până se colorează ușor marginile."
     ]
   },
   {
@@ -599,7 +667,10 @@ const retete = [
       "Piper",
       "1 cană orez"
     ],
-    "nota": "În Rețete adiacente, cantitatea de orez pare ½ cană."
+    "nota": "În Rețete adiacente, cantitatea de orez pare ½ cană.",
+    "completari": [
+      "Înmoaie ceapa și morcovii tocați în ulei. Adaugă ardeii și gogoșarii tăiați, apoi bulionul. Fierbe încet până se înmoaie legumele. Fierbe orezul separat, amestecă-l în tocană și potrivește de sare și piper. Servește caldă."
+    ]
   },
   {
     "id": "placinta-cu-branza",
@@ -623,6 +694,10 @@ const retete = [
       "Zahăr",
       "Esență",
       "Griș sau făină"
+    ],
+    "completari": [
+      "Bate ouăle cu zahărul, apa, uleiul și esența. Adaugă făina cu praful de copt și sarea. Separat, amestecă brânza scursă cu ouăle, zahărul și esența. Adaugă puțin griș dacă mai lasă zer.",
+      "Pune în tavă un strat de aluat, brânza și restul aluatului. Coace la 175 °C până se rumenește și umplutura se încheagă. Lasă să se răcorească înainte de porționare."
     ]
   },
   {
@@ -737,9 +812,9 @@ const retete = [
     ],
     "ingrediente": [
       "Castraveți",
-      "1 L sare",
-      "1 L zahăr",
-      "1 L esență de oțet",
+      "Sare (o măsură, probabil o lingură)",
+      "Zahăr (o măsură, probabil o lingură)",
+      "Esență de oțet (măsură și concentrație neconfirmate)",
       "Piper",
       "Foi de dafin",
       "Usturoi",
@@ -767,9 +842,12 @@ const retete = [
       "Piper boabe",
       "Foi de dafin",
       "1 lingură sare neiodată",
-      "2 L miere"
+      "2 linguri de miere (probabil)"
     ],
-    "nota": "Cantitățile de apă și zahăr sunt corectate de mână. Uleiul apare tăiat."
+    "nota": "Cantitățile de apă și zahăr sunt corectate de mână. Uleiul apare tăiat.",
+    "completari": [
+      "Spală gogoșarii, scoate cotoarele și taie-i în sferturi. Pentru marinadă, încălzește apa, oțetul și mirodeniile cât să se dizolve zahărul și sarea. Proporția de oțet rămâne de confirmat pentru conservare."
+    ]
   },
   {
     "id": "gogosari-cu-sos",
@@ -788,6 +866,9 @@ const retete = [
       "1 linguriță sare",
       "2 linguri muștar",
       "200 g zahăr"
+    ],
+    "completari": [
+      "Taie gogoșarii fâșii. Amestecă bulionul cu muștarul, uleiul, oțetul, zahărul și mirodeniile. Adu sosul la fierbere, adaugă gogoșarii și gătește-i până devin fragezi. Servește după răcire."
     ]
   },
   {
@@ -802,6 +883,9 @@ const retete = [
       "100 g lapte praf",
       "100 g unt",
       "50 g nucă de cocos"
+    ],
+    "completari": [
+      "Freacă untul moale cu zahărul pudră. Adaugă laptele praf și o parte din cocos până obții o pastă modelabilă. Răcește puțin, formează biluțe și tăvălește-le prin cocosul păstrat."
     ]
   },
   {
@@ -831,7 +915,11 @@ const retete = [
       "Se fac 3 blaturi. Se arde zahărul și se întinde pe cele trei blaturi.",
       "Albușurile și zahărul pentru glazură se bat pe abur."
     ],
-    "nota": "După „½ lapte”, manuscrisul menționează „300 ml”. Am folosit măsura explicită din paranteză."
+    "nota": "După „½ lapte”, manuscrisul menționează „300 ml”. Am folosit măsura explicită din paranteză.",
+    "completari": [
+      "Pentru crema dintre blaturi, freacă gălbenușurile cu zahărul și făina. Subțiază treptat cu lapte și amestecă pe foc până se îngroașă. Lasă să se răcească.",
+      "Bate untul moale și încorporează crema câte o lingură când au temperaturi apropiate. Umple blaturile după ce s-a întărit caramelul și întinde glazura deasupra."
+    ]
   },
   {
     "id": "prajitura-cu-nes",
@@ -1078,7 +1166,7 @@ const retete = [
     ],
     "ingrediente": [
       "2 kg pește curățat",
-      "10 L oțet (abreviere în caiet)",
+      "10 linguri de oțet (probabil)",
       "Sare",
       "Foi de dafin",
       "Apă cât să acopere peștele",
@@ -1121,9 +1209,18 @@ const retete = [
       "1 cană lapte",
       "Aproape 1 cană ulei",
       "50 g cacao",
-      "Esență",
+      "Praf de copt după greutatea făinii și dozajul de pe plic (în caiet, 2 pachete)",
       "2 pachete praf de copt",
       "2 căni făină"
+    ],
+    "completari": [
+      "Bate ouăle cu zahărul și adaugă treptat uleiul și laptele. Cerne făina cu cacaua și praful de copt, apoi încorporează-le cu esența. Coace în tavă tapetată la 175 °C până când scobitoarea iese cu firimituri umede, fără aluat crud."
+    ],
+    "repere": [
+      [
+        "Dozajul prafului de copt, Dr. Oetker",
+        "https://www.oetker.ro/produsele/p/praf-de-copt"
+      ]
     ]
   },
   {
@@ -1203,6 +1300,9 @@ const retete = [
       "Gogonele",
       "2 pumni usturoi",
       "Sare"
+    ],
+    "completari": [
+      "Spală harbujii și legumele. Așază-le în vas cu aromatele printre ele. Cantitatea de apă și proporția de sare lipsesc din această fișă."
     ]
   },
   {
@@ -1218,7 +1318,7 @@ const retete = [
       "3–4 ouă",
       "2 linguri de făină",
       "2–3 linguri de griș, dacă brânza nu e suficient scursă",
-      "1 l rasă bicarbonat",
+      "Bicarbonat (în caiet „1 l rasă bicarbonat”, probabil o linguriță)",
       "150 g stafide",
       "300 g zahăr",
       "Stratul II: 800 g smântână scursă de zer",
@@ -1261,6 +1361,9 @@ const retete = [
     ],
     "preparare": [
       "Se fierbe la foc mic."
+    ],
+    "completari": [
+      "Înmoaie usturoiul în ulei și rumenește carnea tocată, desfăcând-o cu lingura. Adaugă sucul de roșii și condimentele. Fierbe domol până se leagă sosul."
     ]
   },
   {
@@ -1276,6 +1379,10 @@ const retete = [
       "250 g zahăr",
       "Cacao",
       "Foi de napolitană, eventual"
+    ],
+    "completari": [
+      "Varianta cu sirop din același caiet începe cu apă și zahăr. Aici apa lipsește din listă. Adaugă cât să umezești zahărul și fierbe până obții un sirop legat.",
+      "Ia de pe foc, topește untul în sirop și încorporează laptele praf cernut cu cacaua. Presează în tavă sau între foi de napolitană. Taie după ce se întărește."
     ]
   },
   {
@@ -1292,6 +1399,10 @@ const retete = [
     ],
     "preparare": [
       "Foile se înmoaie în apă fierbinte. În caiet este notat „2 ore, 180°–190°”."
+    ],
+    "completari": [
+      "Verifică pe ambalaj dacă foile cer prefierbere. Pune puțin sos pe fundul tăvii, apoi alternează foile, sosul bolonez și beșamelul. Acoperă complet ultima foaie cu sos.",
+      "Coace conform ambalajului. Poți începe verificarea după 30 de minute la 180 °C. Foile sunt gata când cuțitul trece ușor prin toate straturile. Lasă să se așeze înainte de tăiere."
     ]
   },
   {
@@ -1309,7 +1420,10 @@ const retete = [
       "Piper",
       "Delikat"
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. În caiet scrie „250 lapte”. Mililitrii sunt deduși din proporțiile sosului."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. În caiet scrie „250 lapte”. Mililitrii sunt deduși din proporțiile sosului.",
+    "completari": [
+      "Topește untul la foc mic, adaugă făina și amestecă un minut, păstrând culoarea deschisă. Toarnă laptele puțin câte puțin, amestecând cu telul. Fierbe domol până când sosul îmbracă lingura. Potrivește de sare și piper."
+    ]
   },
   {
     "id": "carbonara",
@@ -1325,7 +1439,11 @@ const retete = [
       "2 căței de usturoi",
       "400–500 g spaghete"
     ],
-    "nota": "Gramele sunt deduse din proporțiile rețetei."
+    "nota": "Gramele sunt deduse din proporțiile rețetei.",
+    "completari": [
+      "Fierbe spaghetele și păstrează o cană din apa lor. Rumenește kaizerul cu usturoiul. Bate separat ouăle cu smântâna.",
+      "Pune pastele peste kaizer, ia tigaia de pe foc și încorporează sosul. Subțiază cu puțină apă fierbinte de la paste. Pentru acest sos alege ouă pasteurizate."
+    ]
   },
   {
     "id": "prajitura-raffaello",
@@ -1378,7 +1496,7 @@ const retete = [
       "3 căni zahăr",
       "100 g apă",
       "2 căni făină",
-      "1 l bicarbonat stins cu oțet",
+      "Bicarbonat stins cu oțet (în caiet „1 l bicarbonat stins cu oțet”, probabil o linguriță)",
       "Esență"
     ],
     "preparare": [
@@ -1430,7 +1548,11 @@ const retete = [
       "1 cană zahăr",
       "Cremă la alegere"
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate.",
+    "completari": [
+      "Din aluatul cu cacao întinde și coace două foi subțiri pe dosul tăvii. Pentru pandișpan, bate cele patru ouă cu zahărul, încorporează făina și coace în tava de aceeași mărime.",
+      "Întinde cremă pe o foaie de cacao, pune pandișpanul, încă un strat de cremă și a doua foaie. Lasă la rece să se frăgezească."
+    ]
   },
   {
     "id": "cozonac-cu-coaja-de-portocala",
@@ -1469,7 +1591,7 @@ const retete = [
       "Aluat: 9 linguri de zahăr",
       "1 ou",
       "9 linguri de apă",
-      "1 L bicarbonat",
+      "Bicarbonat (în caiet „1 L bicarbonat”, probabil o linguriță)",
       "5 linguri de ulei",
       "Sare",
       "Făină cât cuprinde",
@@ -1501,7 +1623,7 @@ const retete = [
       "9 linguri de zahăr",
       "9 linguri de ulei",
       "9 linguri de lapte",
-      "1 l amoniac",
+      "Amoniu alimentar (în caiet „1 l amoniac”, probabil o linguriță)",
       "Vanilie",
       "Făină cât cuprinde"
     ],
@@ -1547,6 +1669,10 @@ const retete = [
       "1 litru apă caldă",
       "Piper",
       "2 pungi mațe"
+    ],
+    "completari": [
+      "Toacă bine carnea și slănina reci. Frământă cu usturoiul, sarea și piperul, adăugând apa treptat. Prăjește o mostră pentru a verifica gustul.",
+      "Pregătește mațele conform ambalajului, umple-le lejer și răsucește porțiile. Păstrează cârnații proaspeți la rece și gătește-i până ating 71 °C în centru."
     ]
   },
   {
@@ -1561,7 +1687,7 @@ const retete = [
       "125 g zahăr",
       "100 g miere",
       "Vanilie",
-      "1 l rasă bicarbonat",
+      "Bicarbonat (în caiet „1 l rasă bicarbonat”, probabil o linguriță)",
       "60 g unt 80%",
       "1 ou",
       "30–40 ml lapte la nevoie",
@@ -1646,7 +1772,10 @@ const retete = [
       "Esență de vanilie",
       "100 g zahăr pudră"
     ],
-    "nota": "Cifra de la începutul rândului pare 500. Am dedus gramele din măsura mascarpone-ului de pe rândul anterior."
+    "nota": "Cifra de la începutul rândului pare 500. Am dedus gramele din măsura mascarpone-ului de pe rândul anterior.",
+    "completari": [
+      "Amestecă biscuiții zdrobiți cu untul topit, presează în forma cu fund detașabil și răcește. Omogenizează scurt mascarpone cu crema de brânză, zahărul și vanilia. Întinde peste biscuiți și lasă la frigider peste noapte."
+    ]
   },
   {
     "id": "smantanel-cu-foi-de-nuca",
@@ -1661,7 +1790,7 @@ const retete = [
       "125 g zahăr",
       "100 g miere",
       "1 plic zahăr vanilat",
-      "1 l bicarbonat",
+      "Bicarbonat (în caiet „1 l bicarbonat”, probabil o linguriță)",
       "60 g unt 80%",
       "1 ou",
       "30–40 ml lapte",
@@ -1694,7 +1823,10 @@ const retete = [
       "Esență",
       "Fructe"
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate.",
+    "completari": [
+      "Bate ouăle cu zahărul. Adaugă uleiul, laptele și esența. Încorporează făina cernută cu praful de copt. Toarnă în tavă și așază fructele scurse deasupra. Coace la 175 °C până când scobitoarea introdusă între fructe iese curată."
+    ]
   },
   {
     "id": "dulceata-de-ardei-iuti",
@@ -1711,6 +1843,10 @@ const retete = [
       "1 kg zahăr",
       "1 litru oțet",
       "1 lingură sare"
+    ],
+    "completari": [
+      "Curăță ardeii și gogoșarii de cotoare, folosind mănuși pentru cei iuți. Toacă legumele și usturoiul. Fierbe oțetul cu zahărul până începe să se lege.",
+      "Adaugă legumele și sarea. Fierbe domol până când o picătură de sirop se îngroașă pe o farfurie rece. Servește după răcire."
     ]
   },
   {
@@ -1729,6 +1865,10 @@ const retete = [
       "3 linguri zahăr",
       "1 linguriță extract de vanilie",
       "Puțină sare"
+    ],
+    "completari": [
+      "Amestecă gălbenușurile cu laptele, vanilia și untul topit și răcorit. Adaugă făina cu praful de copt. Bate albușurile cu sarea și zahărul și încorporează spuma cu spatula.",
+      "Încinge aparatul de wafe. Coace fiecare porție până se rumenește și se desprinde ușor. Așază wafele pe grătar ca să rămână crocante."
     ]
   },
   {
@@ -1739,7 +1879,7 @@ const retete = [
       35
     ],
     "ingrediente": [
-      "1 L sare la 1 litru de apă",
+      "Sare la 1 litru de apă (în caiet „1 L sare”, probabil o lingură)",
       "Țelină, frunze și rădăcină",
       "4–5 conservant [unitate nescrisă]",
       "Ardei iute",
@@ -1747,7 +1887,10 @@ const retete = [
       "Cimbru",
       "Mărar"
     ],
-    "nota": "„L sare” este o prescurtare păstrată ca atare."
+    "nota": "„L sare” este o prescurtare păstrată ca atare.",
+    "completari": [
+      "Spală harbujii și așază-i în vas cu țelina, ardeii și aromatele printre ei. Măsura de sare și doza de conservant sunt incomplete. Procedura de conservare rămâne de confirmat."
+    ]
   },
   {
     "id": "dulceata-de-gutui",
@@ -1785,7 +1928,10 @@ const retete = [
       "Piper boabe",
       "Foi de dafin"
     ],
-    "nota": "Titlul spune „bureți”, dar cantitatea lor lipsește din lista scrisă."
+    "nota": "Titlul spune „bureți”, dar cantitatea lor lipsește din lista scrisă.",
+    "completari": [
+      "Pentru baza de legume, coace și curăță ardeii și gogoșarii. Înmoaie ceapa și morcovul tocate în ulei, apoi adaugă ardeii, sarea, piperul și dafinul. Pentru zacusca întreagă rămân de confirmat felul și cantitatea bureților."
+    ]
   },
   {
     "id": "cornulete-cu-rahat",
@@ -1803,6 +1949,10 @@ const retete = [
       "Făină cât cuprinde",
       "2–3 linguri smântână",
       "Rahat"
+    ],
+    "completari": [
+      "Freacă untura cu zahărul, adaugă ouăle, smântâna și sarea, apoi făina cu praful de copt până obții un aluat moale. Lasă-l puțin la rece.",
+      "Întinde discuri, taie triunghiuri, pune o bucățică de rahat la bază și rulează. Coace la 175 °C până se rumenesc ușor la bază."
     ]
   },
   {
@@ -1821,6 +1971,9 @@ const retete = [
       "1½ linguriță praf de copt",
       "160 g făină",
       "4 linguri ulei"
+    ],
+    "completari": [
+      "Taie ardeiul și șunca, rade cașcavalul și scurge măslinele. Bate ouăle cu uleiul, adaugă făina cu praful de copt și încorporează umplutura. Coace în forma tapetată la 175 °C până când checul se rumenește și nu mai rămâne aluat umed pe scobitoare."
     ]
   },
   {
@@ -1881,6 +2034,9 @@ const retete = [
     ],
     "preparare": [
       "Se notează „Lapte cacao”. Zahărul și apa se fierb 5 minute."
+    ],
+    "completari": [
+      "După fierberea siropului, ia vasul de pe foc și amestecă untul până se topește. Cerne laptele praf cu cacaua și încorporează-le treptat. Presează în tavă și lasă să se întărească înainte de tăiere."
     ]
   },
   {
@@ -1902,6 +2058,10 @@ const retete = [
     ],
     "preparare": [
       "Este notat amestecul de gălbenușuri, zahăr, lapte și amidon."
+    ],
+    "completari": [
+      "Desfă amidonul cu puțin lapte rece și amestecă-l cu gălbenușurile și zahărul. Adaugă treptat restul de lapte fierbinte. Amestecă pe foc până când crema se îngroașă și începe să clocotească.",
+      "Ia de pe foc și adaugă ciocolata albă și vanilia. Bate untul moale și încorporează treptat crema răcită la aceeași temperatură. Potrivește gustul cu lămâie."
     ]
   },
   {
@@ -1962,6 +2122,9 @@ const retete = [
       "Condiment pentru chiftele Fuchs",
       "Sare și piper, dacă trebuie",
       "Boia pentru culoare"
+    ],
+    "completari": [
+      "Amestecă scurt carnea rece cu grăsimea și condimentele. Modelează chiftele puțin mai late decât chifla. Rumenește-le în tigaie pe ambele fețe până ating 71 °C în centru."
     ]
   },
   {
@@ -1980,7 +2143,10 @@ const retete = [
       "8 linguri de ulei [cifră de verificat]",
       "1 praf de copt"
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. Plicurile sunt deduse din alte rețete ale caietului care scriu măsura complet."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. Plicurile sunt deduse din alte rețete ale caietului care scriu măsura complet.",
+    "completari": [
+      "Bate ouăle cu zahărul și zahărul vanilat. Adaugă uleiul, laptele și făina amestecată cu praful de copt. Întinde în tavă tapetată și coace la 175 °C până când aluatul revine la o apăsare ușoară."
+    ]
   },
   {
     "id": "prajitura-zmeurica",
@@ -2066,6 +2232,9 @@ const retete = [
       "250 g untură",
       "Făină cât cuprinde",
       "1 pahar lapte"
+    ],
+    "completari": [
+      "Desfă drojdia în lapte călduț. Amestecă brânza rasă cu ouăle și grăsimile moi. Adaugă laptele și făina treptat până obții un aluat ușor de întins. Lasă-l acoperit să se destindă, întinde-l și taie bastonașe. Coace la 180 °C până devin aurii pe margini."
     ]
   },
   {
@@ -2083,6 +2252,9 @@ const retete = [
       "4 ouă (8, în paranteză)",
       "100 g griș",
       "200 g făină"
+    ],
+    "completari": [
+      "Pentru umplutură, scurge bine brânza, freac-o cu zahărul și coaja de lămâie, apoi adaugă ouăle pe rând, pornind cu patru. Încorporează grișul și făina. Verifică dacă umplutura își ține forma înainte să decizi dacă mai adaugi ou."
     ]
   },
   {
@@ -2096,12 +2268,16 @@ const retete = [
       "750 g făină",
       "450 ml apă",
       "1 ou",
-      "18 g drojdie verde sau drojdie uscată [cantitate corectată]",
+      "18 g drojdie proaspătă (pentru drojdie uscată, echivalentul indicat pe plic)",
       "Sare",
       "Zahăr",
       "3–4 linguri de ulei"
     ],
-    "nota": "Am dedus unitățile din proporția aluatului și greutatea pâinii din titlu. Cantitatea de drojdie uscată este rescrisă."
+    "nota": "Am dedus unitățile din proporția aluatului și greutatea pâinii din titlu. Cantitatea de drojdie uscată este rescrisă.",
+    "completari": [
+      "Amestecă făina cu apa călduță, drojdia, oul, zahărul și sarea. Frământă încorporând treptat uleiul. Lasă acoperit până își dublează volumul.",
+      "Modelează pâinea, las-o să crească din nou și coace la 200 °C până se rumenește și sună a gol când o bați pe dos. Răcește pe grătar."
+    ]
   },
   {
     "id": "aluat-de-pizza",
@@ -2120,7 +2296,10 @@ const retete = [
     "preparare": [
       "În nota din paranteză se scade din apă dacă se pune ou sau iaurt."
     ],
-    "nota": "Am interpretat „0,560” drept 0,560 kg, după cele 330–350 ml de apă."
+    "nota": "Am interpretat „0,560” drept 0,560 kg, după cele 330–350 ml de apă.",
+    "completari": [
+      "Amestecă drojdia uscată cu făina conform ambalajului. Adaugă sarea și apa treptat și frământă până când aluatul devine elastic. Lasă acoperit până își dublează volumul. Întinde, adaugă toppingul ales și coace în cuptor bine încins până se colorează marginile."
+    ]
   },
   {
     "id": "polonezi",
@@ -2189,7 +2368,10 @@ const retete = [
       "Vanilie",
       "½ praf de copt"
     ],
-    "nota": "Gramele sunt deduse din măsura făinii, de 700 g."
+    "nota": "Gramele sunt deduse din măsura făinii, de 700 g.",
+    "completari": [
+      "Freacă untura cu zahărul și vanilia. Pune ouăle, sarea și făina cu praful de copt. Frământă scurt. Trece aluatul prin forma de biscuiți, taie fâșii și așază-le în tavă. Coace la 175 °C până se rumenesc ușor pe dos."
+    ]
   },
   {
     "id": "salata-de-piept-de-pui-cu-ananas",
@@ -2312,6 +2494,9 @@ const retete = [
     ],
     "preparare": [
       "Broccoli se fierbe separat. Se fierbe orezul basmati în apă, iar la urmă se pune unt."
+    ],
+    "completari": [
+      "Rumenește bucățile de pui în ulei, apoi adaugă ceapa, usturoiul, ardeii și ciupercile. Când legumele s-au înmuiat, pune condimentele și smântâna. Fierbe domol până când puiul este pătruns. Adaugă broccoli la final și servește lângă orezul cu unt."
     ]
   },
   {
@@ -2443,6 +2628,9 @@ const retete = [
       "300 g pesmet",
       "Cacao",
       "Esență"
+    ],
+    "completari": [
+      "Pentru umplutură, bate albușurile cu zahărul și încorporează nuca măcinată, pesmetul, cacaua și esența. Cantitatea de lichid pentru aluat și ingredientul notat „Korent” rămân de lămurit înainte de frământare."
     ]
   },
   {
@@ -2538,7 +2726,10 @@ const retete = [
     "preparare": [
       "Vișinele curățate se lasă să se scurgă de zeamă. Se freacă untul cu zahărul până devine ca o spumă. Se adaugă pe rând gălbenușurile, amestecând continuu, apoi praful de copt dizolvat în puțin lapte, vanilia și coaja de lămâie."
     ],
-    "nota": "Mai multe rânduri despre albușuri, făină și coacere sunt prea șterse pentru o citire sigură."
+    "nota": "Mai multe rânduri despre albușuri, făină și coacere sunt prea șterse pentru o citire sigură.",
+    "completari": [
+      "După gălbenușuri, încorporează făina alternând cu laptele, apoi albușurile bătute spumă. Întinde aluatul în tavă, distribuie vișinele scurse și coace la 175 °C până când scobitoarea iese curată între fructe."
+    ]
   },
   {
     "id": "frisca-crema-de-nuca-si-sirop-fragment",
@@ -2556,7 +2747,10 @@ const retete = [
       "Unt",
       "Sirop: apă, zahăr și esență"
     ],
-    "nota": "Componente de la începutul paginii, fără titlu comun vizibil."
+    "nota": "Componente de la începutul paginii, fără titlu comun vizibil.",
+    "completari": [
+      "Pentru frișcă, bate smântâna grasă foarte rece și adaugă zahărul treptat. Pentru crema de nucă, freacă untul moale și încorporează nuca măcinată, cacaua și esența. Pentru sirop, încălzește apa cu zahărul cât să se dizolve, răcorește și adaugă esența. Montarea lipsește din caiet."
+    ]
   },
   {
     "id": "prajitura-helly",
@@ -2572,7 +2766,7 @@ const retete = [
       "1 cană lapte",
       "50 g ulei",
       "Esență",
-      "1 l bicarbonat stins",
+      "Bicarbonat stins (în caiet „1 l bicarbonat stins”, probabil o linguriță)",
       "2 ouă"
     ],
     "preparare": [
@@ -2859,7 +3053,7 @@ const retete = [
       "½ l lapte",
       "3 linguri de zahăr",
       "2 ouă",
-      "1 l bicarbonat",
+      "Bicarbonat (în caiet „1 l bicarbonat”, probabil o linguriță)",
       "Iaurt cât să iasă ca pentru pandișpan",
       "Smântână și zahăr deasupra"
     ],
@@ -2912,6 +3106,9 @@ const retete = [
     ],
     "preparare": [
       "Se freacă untul cu zahărul, se adaugă nucile, făina, oul și lămâia. Se întinde foaie și se taie în formele dorite."
+    ],
+    "completari": [
+      "Așază fursecurile în tavă, pe hârtie de copt, cu puțin loc între ele. Coace la 175 °C până când se colorează ușor pe margini. Lasă-le câteva minute în tavă înainte să le ridici."
     ]
   },
   {
@@ -2934,7 +3131,10 @@ const retete = [
     "preparare": [
       "Se freacă ouăle cu zahărul. Se adaugă uleiul câte puțin, făina amestecată cu praful de copt și coaja de lămâie."
     ],
-    "nota": "Finalul este șters."
+    "nota": "Finalul este șters.",
+    "completari": [
+      "Așază fursecurile în tavă, pe hârtie de copt, cu puțin loc între ele. Coace la 175 °C până când se colorează ușor pe margini. Lasă-le câteva minute în tavă înainte să le ridici."
+    ]
   },
   {
     "id": "pizza-pe-felii-de-paine",
@@ -3010,8 +3210,8 @@ const retete = [
     "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
-    "id": "tantarele",
-    "titlu": "Țânțărele",
+    "id": "zarzarele",
+    "titlu": "Zărzărele (zarzări)",
     "categorie": "Dulciuri",
     "pagini": [
       "vechi-16"
@@ -3023,8 +3223,12 @@ const retete = [
       "Făină cât cuprinde pentru un aluat moale",
       "Cremă: 100 g rahat",
       "Cacao după gust",
-      "½ unt [unitate nescrisă]"
-    ]
+      "½ pachet de unt (unitate dedusă)"
+    ],
+    "completari": [
+      "Bate ouăle cu zahărul, adaugă uleiul și făina treptat. Pune în tavă grămăjoare mici de aluat și coace-le până se colorează ușor dedesubt. Mărunțește rahatul până devine pastă, amestecă-l cu unt moale și cacao și unește fursecurile reci două câte două."
+    ],
+    "nota": "Titlul de pe pagina 16 se citește „Zărzărele”. Sunt fursecuri umplute cu cremă de rahat și cacao."
   },
   {
     "id": "prajitura-cu-mere-masurata-in-canite",
@@ -3041,6 +3245,9 @@ const retete = [
       "Cremă: mere",
       "Zahăr",
       "Esență"
+    ],
+    "completari": [
+      "Rade merele și călește-le cu zahăr cât să scadă zeama. Adaugă esența și răcește. Bate ouăle cu zahărul, încorporează uleiul, apoi făina. Pune aluatul în două straturi în tavă, cu merele între ele. Coace la 175 °C până se rumenește și centrul este copt."
     ]
   },
   {
@@ -3059,7 +3266,11 @@ const retete = [
       "Esență",
       "Făină cât cuprinde"
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate.",
+    "completari": [
+      "Amestecă ouăle cu zahărul, uleiul, laptele și esența. Dozează amoniul alimentar după greutatea făinii. Adaugă făină până când aluatul se poate întinde subțire.",
+      "Taie fâșii și înfășoară-le pe forme de cornet, suprapunând puțin marginile. Coace până se rumenesc ușor și scoate-le de pe forme când le poți manevra."
+    ]
   },
   {
     "id": "dobos",
@@ -3243,7 +3454,7 @@ const retete = [
       "2 ouă",
       "500 g făină",
       "1 pachet margarină",
-      "1 l bicarbonat",
+      "Bicarbonat (în caiet „1 l bicarbonat”, probabil o linguriță)",
       "2 vanilie [unitate nescrisă]",
       "Nuci fin tăiate"
     ],
@@ -3293,7 +3504,10 @@ const retete = [
     "preparare": [
       "Se amestecă făina, vanilia și laptele, apoi se pun pe foc până scad bine. Separat se bate zahărul cu untul. După ce se răcește, se amestecă crema cu untul."
     ],
-    "nota": "Oul este în lista de ingrediente, fără pas dedicat. Gramele sunt deduse din proporțiile cremei."
+    "nota": "Oul este în lista de ingrediente, fără pas dedicat. Gramele sunt deduse din proporțiile cremei.",
+    "completari": [
+      "Oul din lista de ingrediente se poate bate cu făina și laptele rece înainte de încălzire. Amestecă pe foc până se leagă crema, răcește-o și încorporeaz-o în untul frecat cu zahăr."
+    ]
   },
   {
     "id": "alba-ca-zapada-cu-crema-de-lamaie",
@@ -3307,7 +3521,7 @@ const retete = [
       "5 linguri de apă",
       "5 linguri de zahăr",
       "5 linguri de ulei",
-      "1 l amoniac",
+      "Amoniu alimentar (în caiet „1 l amoniac”, probabil o linguriță)",
       "Făină cât cuprinde",
       "Cremă: ½ l lapte",
       "Coaja de la 2 lămâi",
@@ -3333,7 +3547,7 @@ const retete = [
       "10 linguri de zahăr",
       "10 linguri de ulei",
       "1 căniță lapte bătut",
-      "1 l amoniac",
+      "Amoniu alimentar (în caiet „1 l amoniac”, probabil o linguriță)",
       "Făină cât cuprinde",
       "Brânză"
     ],
@@ -3376,8 +3590,8 @@ const retete = [
       "6 gălbenușuri",
       "180 g margarină",
       "300 g zahăr",
-      "1 l bicarbonat",
-      "1½ L cacao",
+      "Bicarbonat (în caiet „1 l bicarbonat”, probabil o linguriță)",
+      "1½ linguri de cacao (probabil)",
       "200 g făină",
       "250 g lapte",
       "Glazură: 6 albușuri",
@@ -3400,7 +3614,7 @@ const retete = [
       "1 cană zahăr",
       "1 cană făină",
       "100 g ulei",
-      "1 l bicarbonat",
+      "Bicarbonat (în caiet „1 l bicarbonat”, probabil o linguriță)",
       "Zahăr pentru mere",
       "Un pic de griș",
       "Esențe",
@@ -3408,6 +3622,9 @@ const retete = [
     ],
     "preparare": [
       "Se face compoziția ca la pandișpan și se împarte în două. În tavă se pune prima parte, apoi mere cu zahăr, griș și esențe. Se pune a doua parte și se aruncă deasupra mere și nucă."
+    ],
+    "completari": [
+      "După ce ai așezat aluatul și fructele în tavă, coace la 175 °C până se rumenește și o scobitoare introdusă lângă fructe iese fără aluat crud. Lasă să se răcorească înainte să tai."
     ]
   },
   {
@@ -3455,7 +3672,12 @@ const retete = [
       "Esență",
       "12 linguri de zahăr, dintre care 4 linguri se ard"
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. „1 litru 200 gr. lapte” a fost redat ca aproximativ 1,2 litri."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. „1 litru 200 gr. lapte” a fost redat ca aproximativ 1,2 litri.",
+    "completari": [
+      "Caramelizează patru linguri de zahăr și îmbracă fundul formei. Bate cele 12 ouă cu restul zahărului pentru cremă, făina și aromele, apoi încorporează laptele.",
+      "Toarnă peste caramel și coace la 160 °C pe baie de apă până când marginile sunt închegate și centrul tremură ușor. Bate cele cinci ouă de blat cu zahărul, adaugă uleiul și făina cu praful de copt.",
+      "Întinde ușor aluatul peste cremă și continuă coacerea până când blatul este copt. Răcește, ține peste noapte la frigider și răstoarnă pe un platou cu margine pentru sirop."
+    ]
   },
   {
     "id": "salam-de-biscuiti-cu-rahat",
@@ -3494,7 +3716,7 @@ const retete = [
       "1 kg brânză de vaci",
       "1 pachet unt",
       "2 ouă",
-      "2 L bicarbonat",
+      "Bicarbonat (în caiet „2 L”, măsura exactă rămâne de confirmat)",
       "300 g brânză de oi frământată",
       "Sare după gust"
     ],
@@ -3519,6 +3741,9 @@ const retete = [
     ],
     "preparare": [
       "Se face un aluat potrivit, se întinde foaia și se taie cu paharul."
+    ],
+    "completari": [
+      "Așază fursecurile în tavă, pe hârtie de copt, cu puțin loc între ele. Coace la 175 °C până când se colorează ușor pe margini. Lasă-le câteva minute în tavă înainte să le ridici."
     ]
   },
   {
@@ -3535,8 +3760,8 @@ const retete = [
       "Încă 8 linguri de zahăr",
       "8 linguri de ulei",
       "2 ouă",
-      "1 l amoniac",
-      "1 l bicarbonat",
+      "Amoniu alimentar (în caiet „1 l amoniac”, probabil o linguriță)",
+      "Bicarbonat (în caiet „1 l bicarbonat”, probabil o linguriță)",
       "Lapte fierbinte",
       "Făină cât cuprinde",
       "Ulei pentru tavă",
@@ -3601,6 +3826,9 @@ const retete = [
     "preparare": [
       "Se bat albușurile spumă, se adaugă zahărul și romul și se bat până se întăresc din nou. Se pun gălbenușurile și se mai bat de 4–5 ori.",
       "Se adaugă pesmetul și făina, amestecând de 9–10 ori cu telul prin răsturnare, ca să nu se lase albușul. Se lasă la foc 20 minute. Se ornează cu frișcă."
+    ],
+    "completari": [
+      "Încălzește apa cu zahărul până se dizolvă. Ia de pe foc și adaugă romul după ce siropul se răcorește. Înmoaie pe rând savarinele reci, scurge-le și ornează-le cu frișcă."
     ]
   },
   {
@@ -3744,7 +3972,10 @@ const retete = [
       "Se freacă ouăle cu zahărul, apoi cu untul. Se toarnă laptele câte puțin, iar la urmă se adaugă făina cu praful de copt și coaja de lămâie.",
       "Se unge tava mare, se toarnă compoziția și deasupra se așază fructele."
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate.",
+    "completari": [
+      "După ce ai așezat aluatul și fructele în tavă, coace la 175 °C până se rumenește și o scobitoare introdusă lângă fructe iese fără aluat crud. Lasă să se răcorească înainte să tai."
+    ]
   },
   {
     "id": "prajitura-cu-crema-si-bezea",
@@ -3758,7 +3989,7 @@ const retete = [
       "500 g făină",
       "200 g zahăr",
       "4 gălbenușuri",
-      "1 l amoniac sau bicarbonat",
+      "Amoniu alimentar sau bicarbonat (în caiet „1 l amoniac sau bicarbonat”, probabil o linguriță)",
       "150 g margarină",
       "Coajă de lămâie",
       "Lapte sau 2 linguri de smântână",
@@ -3794,6 +4025,9 @@ const retete = [
     ],
     "preparare": [
       "Se bat albușurile cu zahărul, se adaugă gălbenușurile, uleiul, praful de copt și făina. Se pune jumătate din compoziție în tavă, apoi mere și deasupra restul compoziției."
+    ],
+    "completari": [
+      "După ce ai așezat aluatul și fructele în tavă, coace la 175 °C până se rumenește și o scobitoare introdusă lângă fructe iese fără aluat crud. Lasă să se răcorească înainte să tai."
     ]
   },
   {
@@ -3809,6 +4043,9 @@ const retete = [
       "500 g ulei",
       "Sare la 1 litru lichid [cantitate nescrisă]",
       "6 kg gogoșari"
+    ],
+    "completari": [
+      "Spală gogoșarii, curăță-i de cotoare și taie-i în sferturi. Pentru marinadă, amestecă oțetul, uleiul și zahărul. Concentrația oțetului și măsura de sare pentru conservare lipsesc din caiet."
     ]
   },
   {
@@ -3850,7 +4087,10 @@ const retete = [
       "Se taie margarina cuburi și se fărâmițează între degete cu făina. Se pun la mijloc oul, zahărul și smântâna. Se frământă până se formează o cocă omogenă, se împarte în două și se întind foile cu mâna, fiind sfărâmicioase.",
       "Se umplu cu mere rase, stoarse și amestecate cu zahăr, coajă de lămâie și scorțișoară. Se poate pune și un strat de gem de caise."
     ],
-    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate.",
+    "completari": [
+      "După ce ai așezat aluatul și fructele în tavă, coace la 175 °C până se rumenește și o scobitoare introdusă lângă fructe iese fără aluat crud. Lasă să se răcorească înainte să tai."
+    ]
   },
   {
     "id": "cornete-cu-frisca",
@@ -3909,7 +4149,7 @@ const retete = [
     "ingrediente": [
       "3 ouă",
       "6 linguri de zahăr pudră",
-      "2 l cacao",
+      "2 linguri de cacao (probabil)",
       "½ l lapte vanilat",
       "Frișcă, facultativ"
     ],
@@ -4182,7 +4422,10 @@ const retete = [
       "1 cană ulei",
       "1 cană zahăr",
       "3 căni făină",
-      "1 l cu vârf de bicarbonat"
+      "Bicarbonat (în caiet „1 l cu vârf de bicarbonat”, probabil o linguriță)"
+    ],
+    "completari": [
+      "Bate ouăle cu zahărul. Toarnă uleiul treptat, apoi laptele și făina. Pentru lapte dulce poți folosi praf de copt dozat după greutatea făinii în locul bicarbonatului, care are nevoie de un ingredient acid. Coace în forma tapetată la 175 °C până când scobitoarea introdusă în mijloc iese curată."
     ]
   },
   {
@@ -4194,12 +4437,15 @@ const retete = [
     ],
     "ingrediente": [
       "600 g untură",
-      "200 smântână [unitate nescrisă, cifră rescrisă]",
+      "Aproximativ 200 g smântână (cifră rescrisă, grame deduse)",
       "2 ouă",
-      "2 l zahăr",
+      "2 linguri de zahăr (probabil)",
       "1 cub drojdie",
       "Făină cât cuprinde",
-      "1–2 l oțet"
+      "1–2 linguri de oțet (probabil)"
+    ],
+    "completari": [
+      "Freacă drojdia cu zahărul, adaugă smântâna, ouăle, untura moale și oțetul. Încorporează făină până obții un aluat fraged care se poate întinde. Lasă-l acoperit să se destindă. Întinde foi rotunde, taie triunghiuri și rulează de la bază. Coace la 175 °C până se rumenesc ușor la bază."
     ]
   },
   {

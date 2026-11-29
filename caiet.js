@@ -92,10 +92,10 @@ function listaFisei(titlu, valori, tip) {
   continut.append(element('h3', titlu), listaNoua);
 }
 
-function deschideExport(titlu, eticheta, text, optiuni = []) {
+function deschideExport(titlu, eticheta, text, optiuni = [], actiune = 'Copiază mesajul') {
   exportTitlu.textContent = titlu;
   exportEticheta.textContent = eticheta;
-  exportButon.textContent = optiuni.length ? 'Copiază lista' : 'Copiază mesajul';
+  exportButon.textContent = optiuni.length ? 'Copiază lista' : actiune;
   exportStatus.textContent = '';
   exportText.value = text;
   exportIngrediente.replaceChildren(...optiuni);
@@ -151,7 +151,7 @@ document.querySelector('#distribuie').addEventListener('click', async () => {
 exportIngrediente.addEventListener('change', actualizeazaLista);
 exportButon.addEventListener('click', async () => {
   if (await copiazaText(exportText.value)) {
-    exportStatus.textContent = exportIngrediente.hidden ? 'Mesaj copiat.' : 'Listă copiată.';
+    exportStatus.textContent = exportIngrediente.hidden ? 'Text copiat.' : 'Listă copiată.';
   } else {
     exportText.focus();
     exportText.select();
@@ -161,7 +161,8 @@ exportButon.addEventListener('click', async () => {
 
 function afiseazaFisa() {
   const hash = location.hash;
-  const id = hash.startsWith('#reteta-') ? hash.slice(8) : '';
+  const idCerut = hash.startsWith('#reteta-') ? hash.slice(8) : '';
+  const id = idCerut === 'tantarele' ? 'zarzarele' : idCerut;
   const reteta = retete.find(intrare => intrare.id === id);
   const cheie = hash.startsWith('#pagina-') ? hash.slice(8) : '';
   const pagina = pagini.get(cheie);
@@ -182,10 +183,40 @@ function afiseazaFisa() {
     continut.append(exporta);
     if (reteta.preparare?.length) {
       listaFisei('Cum se face', reteta.preparare, 'ol');
-    } else if (!reteta.nota) {
+    } else if (!reteta.nota && !reteta.completari) {
       continut.append(element('p', 'În caiet sunt trecute doar ingredientele.'));
     }
+    const titluCompletari = reteta.titluCompletari || 'Pași sugerați';
+    if (reteta.completari) listaFisei(titluCompletari, reteta.completari, 'ol');
     if (reteta.nota) continut.append(element('p', reteta.nota, 'nota'));
+    const copiaza = element('button', 'Copiază toată rețeta');
+    copiaza.type = 'button';
+    const status = element('span');
+    status.setAttribute('role', 'status');
+    copiaza.addEventListener('click', async () => {
+      const sectiuni = [reteta.titlu, 'Ingrediente\n' + reteta.ingrediente.map(s => '• ' + s).join('\n')];
+      for (const [titlu, pasi] of [['Cum se face', reteta.preparare], [titluCompletari, reteta.completari]]) {
+        if (pasi?.length) sectiuni.push(titlu + '\n' + pasi.map((pas, i) => (i + 1) + '. ' + pas).join('\n'));
+      }
+      if (reteta.nota) sectiuni.push(reteta.nota);
+      if (reteta.repere) sectiuni.push(reteta.repere.map(([nume, url]) => nume + ' — ' + url).join('\n'));
+      sectiuni.push(urlDistribuire + '#reteta-' + reteta.id);
+      const text = sectiuni.join('\n\n');
+      if (await copiazaText(text)) status.textContent = ' Rețetă copiată.';
+      else deschideExport('Copiază toată rețeta', reteta.titlu, text, [], 'Copiază rețeta');
+    });
+    continut.append(copiaza, status);
+    if (reteta.repere) {
+      const repere = element('details', '', 'original');
+      const lista = element('ul');
+      for (const [nume, url] of reteta.repere) {
+        const rand = element('li');
+        rand.append(legatura(nume, url));
+        lista.append(rand);
+      }
+      repere.append(element('summary', 'Repere culinare'), lista);
+      continut.append(repere);
+    }
     const surse = element('nav', '', 'surse');
     surse.setAttribute('aria-label', 'Pagini originale');
     for (const ref of reteta.pagini) {
