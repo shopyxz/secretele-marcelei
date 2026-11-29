@@ -21,22 +21,14 @@
     <a class="marca" href="#">Secretele Marcelei</a>
     <nav aria-label="Cuprins">
       <a href="#retete">Rețete</a>
-      <a href="#pagini">Caietul original</a>
     </nav>
   </header>
   <main class="caiet">
     <section class="coperta" aria-labelledby="coperta-titlu">
-      <div>
-        <h1 id="coperta-titlu">Secretele<br><em>Marcelei</em></h1>
-        <p class="dedicatie">Rețetele cu care ne-ai adunat la masă.</p>
-        <a class="eticheta" href="#retete">Deschide caietul</a>
-      </div>
-      <figure>
-        <a href="#pagina-6" aria-label="Vezi rețeta originală de fursecuri cu vișine">
-          <img src="pagini/p-06.jpg" alt="Fotografie din caietul Marcelei, cu rețeta de fursecuri cu vișine" width="1050" height="1400">
-        </a>
-        <figcaption><a href="#pagina-6">Vezi rețeta originală</a></figcaption>
-      </figure>
+      <h1 id="coperta-titlu">Secretele <em>Marcelei</em></h1>
+      <p class="dedicatie">Rețetele cu care ne-ai adunat la masă.</p>
+      <button id="distribuie" class="eticheta" type="button">Copiază mesajul să îl trimiți cuiva drag</button>
+      <p id="status-distribuire" role="status"></p>
     </section>
     <section id="retete" class="sectiune" aria-labelledby="retete-titlu">
       <h2 id="retete-titlu">Rețete</h2>
@@ -52,17 +44,28 @@
       <ul id="lista" class="lista"></ul>
       <noscript>Poți răsfoi fotografiile din folderul pagini. Pentru căutare și transcrieri, activează JavaScript.</noscript>
     </section>
-    <section id="pagini" class="sectiune arhiva" aria-labelledby="pagini-titlu">
-      <h2 id="pagini-titlu">Caietul original</h2>
+    <details id="pagini" class="sectiune arhiva">
+      <summary>Caietele originale</summary>
       <p>Fotografiile din cele trei PDF-uri, în ordinea din fiecare fișier.</p>
       <div id="index-pagini"></div>
-    </section>
+    </details>
   </main>
   <dialog id="fisa" aria-labelledby="fisa-titlu">
     <div class="bara-fisei">
       <button type="button" id="inchide">Închide</button>
     </div>
     <div id="continut-fisa"></div>
+  </dialog>
+  <dialog id="export" aria-labelledby="export-titlu">
+    <div class="bara-fisei">
+      <form method="dialog"><button>Închide</button></form>
+    </div>
+    <h2 id="export-titlu"></h2>
+    <fieldset id="ingrediente-export" hidden></fieldset>
+    <label for="text-export" id="eticheta-export"></label>
+    <textarea id="text-export" rows="5" readonly></textarea>
+    <button id="copiaza-export" class="eticheta" type="button"></button>
+    <p id="status-export" role="status"></p>
   </dialog>
 </body>
 </html>

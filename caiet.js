@@ -12,6 +12,15 @@ const pagini = new Map();
 const fisa = document.querySelector('#fisa');
 const continut = document.querySelector('#continut-fisa');
 const inchide = document.querySelector('#inchide');
+const exportDialog = document.querySelector('#export');
+const exportTitlu = document.querySelector('#export-titlu');
+const exportIngrediente = document.querySelector('#ingrediente-export');
+const exportEticheta = document.querySelector('#eticheta-export');
+const exportText = document.querySelector('#text-export');
+const exportButon = document.querySelector('#copiaza-export');
+const exportStatus = document.querySelector('#status-export');
+const distribuireStatus = document.querySelector('#status-distribuire');
+const urlDistribuire = document.querySelector('meta[property="og:url"]').content;
 let categorieActiva = 'Toate';
 let sectiuneAnterioara = '';
 
@@ -83,6 +92,73 @@ function listaFisei(titlu, valori, tip) {
   continut.append(element('h3', titlu), listaNoua);
 }
 
+function deschideExport(titlu, eticheta, text, optiuni = []) {
+  exportTitlu.textContent = titlu;
+  exportEticheta.textContent = eticheta;
+  exportButon.textContent = optiuni.length ? 'Copiază lista' : 'Copiază mesajul';
+  exportStatus.textContent = '';
+  exportText.value = text;
+  exportIngrediente.replaceChildren(...optiuni);
+  exportIngrediente.hidden = !optiuni.length;
+  exportButon.disabled = false;
+  exportDialog.showModal();
+}
+
+function exportaIngrediente(reteta) {
+  const optiuni = reteta.ingrediente.map(ingredient => {
+    const eticheta = element('label', '', 'ingredient-export');
+    const bifa = element('input');
+    bifa.type = 'checkbox';
+    bifa.checked = true;
+    bifa.value = ingredient;
+    eticheta.append(bifa, element('span', ingredient));
+    return eticheta;
+  });
+  deschideExport('Lista de cumpărături', 'Listă pentru ' + reteta.titlu, '', [
+    element('legend', 'Bifează ce ai nevoie să cumperi'),
+    ...optiuni,
+  ]);
+  actualizeazaLista();
+}
+
+function actualizeazaLista() {
+  const selectate = Array.from(exportIngrediente.querySelectorAll('input:checked'), input => '• ' + input.value);
+  exportText.value = selectate.join('\n');
+  exportButon.disabled = !selectate.length;
+  exportStatus.textContent = '';
+}
+
+async function copiazaText(text) {
+  if (!navigator.clipboard?.writeText) return false;
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+document.querySelector('#distribuie').addEventListener('click', async () => {
+  const mesaj = 'M-am gândit să-ți trimit Secretele Marcelei, un caiet cu rețete de familie.\n' + urlDistribuire;
+  distribuireStatus.textContent = '';
+  if (await copiazaText(mesaj)) {
+    distribuireStatus.textContent = 'Mesaj copiat. Îl poți lipi în WhatsApp.';
+  } else {
+    deschideExport('Mesaj de trimis', 'Mesaj pentru cineva drag', mesaj);
+  }
+});
+
+exportIngrediente.addEventListener('change', actualizeazaLista);
+exportButon.addEventListener('click', async () => {
+  if (await copiazaText(exportText.value)) {
+    exportStatus.textContent = exportIngrediente.hidden ? 'Mesaj copiat.' : 'Listă copiată.';
+  } else {
+    exportText.focus();
+    exportText.select();
+    exportStatus.textContent = 'Textul este selectat. Alege Copiază din meniul dispozitivului.';
+  }
+});
+
 function afiseazaFisa() {
   const hash = location.hash;
   const id = hash.startsWith('#reteta-') ? hash.slice(8) : '';
@@ -100,6 +176,10 @@ function afiseazaFisa() {
   continut.replaceChildren(titlu);
   if (reteta) {
     listaFisei('Ingrediente', reteta.ingrediente, 'ul');
+    const exporta = element('button', 'Exportă lista de cumpărături');
+    exporta.type = 'button';
+    exporta.addEventListener('click', () => exportaIngrediente(reteta));
+    continut.append(exporta);
     if (reteta.preparare?.length) {
       listaFisei('Cum se face', reteta.preparare, 'ol');
     } else if (!reteta.nota) {
@@ -108,12 +188,13 @@ function afiseazaFisa() {
     if (reteta.nota) continut.append(element('p', reteta.nota, 'nota'));
     const surse = element('nav', '', 'surse');
     surse.setAttribute('aria-label', 'Pagini originale');
-    surse.append(element('span', 'În caiet'));
     for (const ref of reteta.pagini) {
       const sursa = pagini.get(String(ref));
       surse.append(legatura(sursa.titlu, '#pagina-' + ref));
     }
-    continut.append(surse);
+    const original = element('details', '', 'original');
+    original.append(element('summary', 'Vezi rețeta originală'), surse);
+    continut.append(original);
   } else {
     const { colectie, numar } = pagina;
     const nav = element('nav', '', 'rasfoire');
