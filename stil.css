@@ -159,6 +159,7 @@ dialog ul, dialog ol { margin: 6px 0 14px; padding-left: 1.2em; }
 dialog li { padding-bottom: 4px; }
 .nota { margin-top: 16px; padding: 8px 12px; border-left: 2px solid var(--rosu); background: #f2e1be; }
 .original { margin-top: 22px; }
+.pagina-unica { display: block; width: fit-content; padding-block: 6px; }
 .surse { margin-top: 8px; }
 .scan { width: 100%; margin-top: 12px; }
 

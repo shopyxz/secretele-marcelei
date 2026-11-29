@@ -217,15 +217,20 @@ function afiseazaFisa() {
       repere.append(element('summary', 'Repere culinare'), lista);
       continut.append(repere);
     }
-    const surse = element('nav', '', 'surse');
-    surse.setAttribute('aria-label', 'Pagini originale');
-    for (const ref of reteta.pagini) {
-      const sursa = pagini.get(String(ref));
-      surse.append(legatura(sursa.titlu, '#pagina-' + ref));
+    if (reteta.pagini.length === 1) {
+      const original = legatura('Vezi rețeta originală', '#pagina-' + reteta.pagini[0]);
+      original.className = 'original pagina-unica';
+      continut.append(original);
+    } else if (reteta.pagini.length > 1) {
+      const surse = element('nav', '', 'surse');
+      surse.setAttribute('aria-label', 'Pagini originale');
+      for (const ref of reteta.pagini) {
+        surse.append(legatura(pagini.get(String(ref)).titlu, '#pagina-' + ref));
+      }
+      const original = element('details', '', 'original');
+      original.append(element('summary', 'Vezi rețeta originală'), surse);
+      continut.append(original);
     }
-    const original = element('details', '', 'original');
-    original.append(element('summary', 'Vezi rețeta originală'), surse);
-    continut.append(original);
   } else {
     const { colectie, numar } = pagina;
     const nav = element('nav', '', 'rasfoire');
