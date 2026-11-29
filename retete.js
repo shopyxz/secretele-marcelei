@@ -35,9 +35,9 @@ const retete = [
       "8 ouă",
       "900 g zahăr + 250 g apă la fiert",
       "3 cutii de ananas",
-      "„3,500 frișcă”"
+      "Aprox. 3,5 kg frișcă"
     ],
-    "nota": "La frișcă, unitatea nu apare în dreptul cantității. La această variantă sunt trecute doar ingredientele."
+    "nota": "Am interpretat „3,500 frișcă” drept aproximativ 3,5 kg, după proporțiile acestei variante. Caietul dă doar ingredientele."
   },
   {
     "id": "pasca-cu-smantana",
@@ -50,15 +50,15 @@ const retete = [
     "ingrediente": [
       "2 kg smântână",
       "6 ouă",
-      "5 L amidon",
-      "5 L făină",
+      "5 linguri de amidon",
+      "5 linguri de făină",
       "Zahăr după gust",
       "Stafide și esențe"
     ],
     "preparare": [
       "Se pun la fiert și se amestecă bine până se îngroașă. Se pun stafide și esențe."
     ],
-    "nota": "În caiet măsura este „L”. De verificat cu Marcela dacă înseamnă linguri. În rețetarul vechi, în loc de „amidon” apare „geamil”."
+    "nota": "În această rețetă, „L” înseamnă probabil linguri. Rețetarul vechi scrie „geamil” în loc de „amidon”."
   },
   {
     "id": "saratele",
@@ -244,8 +244,8 @@ const retete = [
       "Salam sau șuncă",
       "3 ouă",
       "2 cepe",
-      "12 L iaurt",
-      "2 L smântână",
+      "12 linguri de iaurt",
+      "2 linguri de smântână",
       "250 g făină",
       "50 ml ulei",
       "1 praf de copt",
@@ -254,7 +254,7 @@ const retete = [
     "preparare": [
       "Ceapa și salamul se undesc. Se pune jumătate din compoziție, iar ceapa și salamul se pun la mijloc."
     ],
-    "nota": "Cantitatea de iaurt pare „12 L”. Finalul primei notițe e la marginea fotografiei."
+    "nota": "Iaurtul și smântâna sunt măsurate probabil cu lingura, după „L” și proporțiile rețetei. Finalul primei notițe ajunge la marginea fotografiei."
   },
   {
     "id": "nuci",
@@ -266,14 +266,15 @@ const retete = [
     "ingrediente": [
       "2 ouă",
       "500 g untură",
-      "10 L zahăr",
+      "10 linguri de zahăr",
       "Esență",
       "1 l amoniac",
       "Pentru cremă: 150 g nuci",
       "50 g cacao",
       "Zahăr după gust",
       "Unt"
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "chec-cu-nuci-si-cacao",
@@ -309,16 +310,17 @@ const retete = [
     ],
     "ingrediente": [
       "50 g cacao",
-      "4 L lapte",
-      "6 L zahăr",
-      "2 L făină",
+      "4 linguri de lapte",
+      "6 linguri de zahăr",
+      "2 linguri de făină",
       "100 g unt",
       "3 ouă"
     ],
     "preparare": [
       "Se fierb laptele, cacaua, zahărul și făina până se îngroașă.",
       "Când e rece se adaugă untul, albușurile și gălbenușurile bătute spumă."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "snickers",
@@ -331,25 +333,26 @@ const retete = [
       "Blat: 9 albușuri",
       "300 g zahăr",
       "300 g nucă măcinată",
-      "5 L făină",
+      "5 linguri de făină",
       "1 praf de copt",
       "Un praf de sare",
       "Glazură albă: 200 g ciocolată albă",
-      "5 L ulei",
+      "5 linguri de ulei",
       "Cremă: 9 gălbenușuri",
-      "7 L zahăr pentru caramel",
-      "7 L zahăr pentru gălbenușuri",
+      "7 linguri de zahăr pentru caramel",
+      "7 linguri de zahăr pentru gălbenușuri",
       "300 g nucă bucăți",
       "300 g margarină",
       "Glazură neagră: 200 g ciocolată neagră",
-      "5 L ulei"
+      "5 linguri de ulei"
     ],
     "preparare": [
       "Albușurile se bat spumă cu un praf de sare. Se adaugă zahărul și se bat bine. Se adaugă nuca măcinată și făina amestecată cu praful de copt. Se coace în tava cu hârtie de copt la foc potrivit.",
       "Pentru glazura albă, ciocolata și uleiul se topesc pe abur.",
-      "Se prăjesc bucățile de nucă. Se caramelizează 7 L zahăr și se sting cu margarina. Se freacă gălbenușurile cu celelalte 7 L zahăr și se adaugă la caramel pe foc. Se adaugă nuca și se fierbe crema până se îngroașă. Se întinde călduță peste ciocolata albă.",
+      "Se prăjesc bucățile de nucă. Se caramelizează 7 linguri de zahăr și se sting cu margarina. Se freacă gălbenușurile cu celelalte 7 linguri de zahăr și se adaugă la caramel pe foc. Se adaugă nuca și se fierbe crema până se îngroașă. Se întinde călduță peste ciocolata albă.",
       "Glazura neagră se face pe bain-marie și se lasă la răcit."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "cornulete-cu-cascaval",
@@ -407,9 +410,9 @@ const retete = [
     ],
     "ingrediente": [
       "3 ouă",
-      "3 L ulei",
+      "3 linguri de ulei",
       "1 cană zahăr",
-      "3 L lapte",
+      "3 linguri de lapte",
       "1 lingură amoniac stins",
       "Făină",
       "2 kg mere rase fără coajă",
@@ -419,7 +422,8 @@ const retete = [
     "preparare": [
       "Ouăle + zahărul și laptele, apoi făina și amoniacul. Compoziția se împarte în trei. Foile se coc pe dosul tăvii.",
       "Călești merele cu zahărul și le pui între foi cu tot cu sirop. Se dă la rece până a doua zi și apoi pudrezi cu zahăr."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "crema-pentru-foi-lica",
@@ -452,16 +456,17 @@ const retete = [
     "ingrediente": [
       "3 ouă",
       "300 g lapte",
-      "5 L zahăr",
+      "5 linguri de zahăr",
       "200 g ulei",
       "1 praf de copt",
       "50 g drojdie",
-      "4 L cacao la foaia maro",
+      "4 linguri de cacao la foaia maro",
       "Făină"
     ],
     "preparare": [
       "Toate ingredientele fără făină se bat cu telul și se lasă la crescut."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "salata-cu-piept-de-pui",
@@ -808,25 +813,25 @@ const retete = [
     ],
     "ingrediente": [
       "Blat: 3 ouă",
-      "3 L apă",
-      "3 L nucă",
-      "5 L făină",
-      "6 L zahăr",
+      "3 linguri de apă",
+      "3 linguri de nucă",
+      "5 linguri de făină",
+      "6 linguri de zahăr",
       "1 linguriță bicarbonat",
       "400 g zahăr pentru caramel",
-      "Cremă: ½ lapte (300 ml, în paranteză)",
+      "Cremă: 300 ml lapte",
       "3 gălbenușuri",
       "200 g zahăr",
-      "3 L făină",
+      "3 linguri de făină",
       "250 g unt",
       "Glazură: 3 albușuri",
-      "6 L zahăr"
+      "6 linguri de zahăr"
     ],
     "preparare": [
       "Se fac 3 blaturi. Se arde zahărul și se întinde pe cele trei blaturi.",
       "Albușurile și zahărul pentru glazură se bat pe abur."
     ],
-    "nota": "Caietul are ambele notații la laptele pentru cremă."
+    "nota": "După „½ lapte”, manuscrisul menționează „300 ml”. Am folosit măsura explicită din paranteză."
   },
   {
     "id": "prajitura-cu-nes",
@@ -837,25 +842,26 @@ const retete = [
     ],
     "ingrediente": [
       "6 albușuri",
-      "14 L zahăr pudră",
+      "14 linguri de zahăr pudră",
       "6 gălbenușuri",
-      "10 L nuci măcinate",
-      "3–4 L făină",
+      "10 linguri de nuci măcinate",
+      "3–4 linguri de făină",
       "Un vârf de cuțit de praf de copt",
       "Cremă: 400 g unt",
       "150 g zahăr",
-      "3 L nes",
+      "3 linguri de nes",
       "1 cană nuci prăjite și tăiate",
-      "Glazură: 4 L zahăr",
-      "2 L apă",
-      "1 L cacao",
+      "Glazură: 4 linguri de zahăr",
+      "2 linguri de apă",
+      "1 lingură de cacao",
       "50 g unt",
       "1 ciocolată"
     ],
     "preparare": [
       "Se bat albușurile spumă. Se adaugă zahărul pudră, gălbenușurile câte unul, nucile, făina și praful de copt. Coacere 30 minute.",
       "Nucile prăjite tăiate se pun peste cremă."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "rafaelo-cu-doua-blaturi",
@@ -869,12 +875,12 @@ const retete = [
       "Mousse: 500 g smântână",
       "550 g ciocolată albă",
       "100 g smântână",
-      "1 sau 2 L lichior de cocos",
+      "1 sau 2 linguri de lichior de cocos",
       "5 g gelatină",
       "Blatul I: 5 albușuri",
       "150 g zahăr",
-      "150 fulgi de cocos [unitate nescrisă]",
-      "1 L făină",
+      "150 g fulgi de cocos",
+      "1 lingură de făină",
       "½ praf de copt",
       "Câteva picături vanilie",
       "Blatul II: 3 ouă",
@@ -888,11 +894,12 @@ const retete = [
       "Fulgi de cocos pentru decor"
     ],
     "preparare": [
-      "Gelatina se hidratează în apă 5–10 minute, apoi se topește pe bain-marie fără a fierbe. Se amestecă întâi cu 2–3 L de cremă de ciocolată, apoi cu restul. Se mixează și se întinde imediat pe blaturi.",
+      "Gelatina se hidratează în apă 5–10 minute, apoi se topește pe bain-marie fără a fierbe. Se amestecă întâi cu 2–3 linguri de cremă de ciocolată, apoi cu restul. Se mixează și se întinde imediat pe blaturi.",
       "Pentru blatul I, se bat albușurile cu zahărul până se întăresc, se adaugă treptat restul și se coace 20–25 minute, la foc potrivit (180°C).",
       "Pentru blatul II, se freacă gălbenușurile cu zahărul, lichiorul și uleiul. Albușurile se bat spumă cu zahărul lor, se amestecă apoi cu gălbenușurile și făina cu praf de copt. Se coace la foc potrivit. Blatul II se însiropează cu lichior de cocos.",
       "Blatul II poate fi însiropat și cu lapte de cocos sau lapte caramel. Se pune jumătate din cremă, apoi blatul I, restul cremei și fulgi de cocos. Se dă la frigider o noapte."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. Cele 150 g de fulgi apar cu unitate în cealaltă variantă Raffaello, la pagina 26, în blatul cu aceleași cantități de albușuri și zahăr."
   },
   {
     "id": "cheesecake-oreo",
@@ -949,8 +956,8 @@ const retete = [
     ],
     "ingrediente": [
       "5 ouă",
-      "5 L ulei",
-      "5 L făină",
+      "5 linguri de ulei",
+      "5 linguri de făină",
       "Sare",
       "5–6 măsline fâșii",
       "600 g ficat",
@@ -962,7 +969,8 @@ const retete = [
     "preparare": [
       "Ouăle se bat ca la pandișpan cu ulei, făină și sare. Se notează 5–6 măsline fâșii. Blatul se scoate pe prosop umed.",
       "Ficatul cu ceapa undită se dă pe mașină și se freacă cu unt. În compoziție se pun bucățele de gogoșari și măsline."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-cehoslovaca-cu-ness",
@@ -973,9 +981,9 @@ const retete = [
     ],
     "ingrediente": [
       "Blat: 7–10 ouă",
-      "7 L nucă măcinată",
-      "7 L făină",
-      "10 L zahăr",
+      "7 linguri de nucă măcinată",
+      "7 linguri de făină",
+      "10 linguri de zahăr",
       "1 praf de copt",
       "Vanilie",
       "Cremă: 200 g unt",
@@ -985,7 +993,8 @@ const retete = [
     ],
     "preparare": [
       "Pentru cremă, untul se freacă cu zahărul pudră și se adaugă nuca și nessul."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-cu-branza-si-fanta",
@@ -996,23 +1005,24 @@ const retete = [
     ],
     "ingrediente": [
       "Blat: 6 gălbenușuri și 6 albușuri",
-      "6 L zahăr",
-      "2 L cacao",
+      "6 linguri de zahăr",
+      "2 linguri de cacao",
       "10 ml ulei",
-      "4 L făină",
+      "4 linguri de făină",
       "1 pachet praf de copt",
       "Cremă 1: 500 g brânză de vaci moale",
       "200 g zahăr pudră",
       "200 g unt",
       "Cremă 2: 2 pachete budincă de vanilie",
-      "7 L zahăr",
+      "7 linguri de zahăr",
       "750 ml Fanta de portocale"
     ],
     "preparare": [
       "Se bat gălbenușurile, zahărul, cacaua și uleiul cu mixerul. Separat se amestecă făina, praful de copt și albușurile spumă. Se combină și se pune în tavă unsă și tapetată.",
       "Brânza, zahărul pudră și untul se amestecă până se face o cremă, pusă pe blatul rece.",
       "Budinca cu zahăr și Fanta, după ce se răcește, se pune peste crema de brânză."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "eclere-cu-crema-de-vanilie",
@@ -1129,7 +1139,7 @@ const retete = [
       "Vanilie",
       "3 lămâi",
       "1 pachet unt",
-      "2–4 L făină"
+      "2–4 linguri de făină"
     ],
     "preparare": [
       "Făina se dizolvă cu o cană de lapte și se toarnă în laptele fierbinte și îndulcit. Se pune vanilia, untul, apoi zeama și coaja de lămâie."
@@ -1146,7 +1156,7 @@ const retete = [
     "ingrediente": [
       "1 kg arpacaș",
       "3 L apă",
-      "0,500 zahăr [unitate nescrisă]",
+      "500 g zahăr",
       "Esență",
       "Nucă",
       "Biscuiți",
@@ -1154,7 +1164,8 @@ const retete = [
     ],
     "preparare": [
       "Arpacașul cu apa și zahărul se fierbe."
-    ]
+    ],
+    "nota": "„0,500” este citit ca jumătate de kilogram, după notația folosită pentru arpacaș."
   },
   {
     "id": "socata",
@@ -1205,31 +1216,32 @@ const retete = [
     "ingrediente": [
       "Stratul I: 1 kg brânză de vaci",
       "3–4 ouă",
-      "2 L făină",
-      "2–3 L griș, dacă brânza nu e suficient scursă",
+      "2 linguri de făină",
+      "2–3 linguri de griș, dacă brânza nu e suficient scursă",
       "1 l rasă bicarbonat",
       "150 g stafide",
       "300 g zahăr",
       "Stratul II: 800 g smântână scursă de zer",
       "4–5 gălbenușuri",
       "200 g zahăr",
-      "2 L făină",
-      "3 L griș",
-      "2 L cacao",
+      "2 linguri de făină",
+      "3 linguri de griș",
+      "2 linguri de cacao",
       "3 plicuri zahăr vanilat",
       "Stratul III: 4–5 albușuri rămase",
-      "8–10 L zahăr",
-      "5 L nucă de cocos",
-      "5 L nucă",
-      "Pentru tavă: 2 L ulei",
-      "2 L pesmet"
+      "8–10 linguri de zahăr",
+      "5 linguri de nucă de cocos",
+      "5 linguri de nucă",
+      "Pentru tavă: 2 linguri de ulei",
+      "2 linguri de pesmet"
     ],
     "preparare": [
       "Dai brânza prin mașina de tocat. La ouă și zahăr adaugi făina, grișul și bicarbonatul stins. Amesteci cu brânza și stafidele.",
       "Freaci gălbenușurile cu zahărul, adaugi făina, zahărul vanilat și grișul amestecat cu cacao. Încorporezi în smântână.",
       "Bați albușurile spumă, adaugi zahărul și bați ca la bezea. Amesteci cu nuca de cocos și nuca.",
       "Ungi tava cu ulei și pesmet. Torni și nivelezi straturile I și II. Coci o oră la foc potrivit. Când e aproape gata, torni stratul III și mai coci 10 minute la foc potrivit. Lași să se răcească în tavă, apoi scoți pe platou."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "sos-bolonez",
@@ -1291,12 +1303,13 @@ const retete = [
     ],
     "ingrediente": [
       "50 g unt",
-      "1 L făină",
-      "250 lapte [unitate nescrisă]",
+      "1 lingură de făină",
+      "250 ml lapte",
       "Sare",
       "Piper",
       "Delikat"
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. În caiet scrie „250 lapte”. Mililitrii sunt deduși din proporțiile sosului."
   },
   {
     "id": "carbonara",
@@ -1310,8 +1323,9 @@ const retete = [
       "200–300 g smântână",
       "Kaizer prăjit",
       "2 căței de usturoi",
-      "400–500 spaghete [unitate nescrisă]"
-    ]
+      "400–500 g spaghete"
+    ],
+    "nota": "Gramele sunt deduse din proporțiile rețetei."
   },
   {
     "id": "prajitura-raffaello",
@@ -1335,7 +1349,7 @@ const retete = [
       "Blat II: 5 albușuri",
       "150 g zahăr",
       "150 g fulgi de cocos",
-      "2 L făină",
+      "2 linguri de făină",
       "½ praf de copt",
       "Câteva picături esență de migdale",
       "Fulgi de cocos pentru decor"
@@ -1345,7 +1359,8 @@ const retete = [
       "Pentru blatul I se freacă gălbenușurile cu 100 g zahăr, laptele și uleiul. Albușurile se bat cu zahărul rămas. Se amestecă cu gălbenușurile și cu făina cu praf de copt. Se coace pe hârtie de copt 20–25 minute la 180°C.",
       "Pentru blatul II se bat albușurile spumă tare cu zahărul. Se adaugă cocosul, făina cu praful de copt și esența. Se coace în tavă căptușită cu hârtie, 20–25 minute la 180°C.",
       "Blatul I e baza, apoi cremă, blatul II, iar cremă și fulgi de cocos. Se dă la frigider."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "negresa-cu-glazura-din-compozitie",
@@ -1359,7 +1374,7 @@ const retete = [
     "ingrediente": [
       "6 ouă",
       "½ pachet unt",
-      "6 L cacao",
+      "6 linguri de cacao",
       "3 căni zahăr",
       "100 g apă",
       "2 căni făină",
@@ -1369,7 +1384,8 @@ const retete = [
     "preparare": [
       "Apa cu zahărul și cacaua se fierb 10 minute. Se dă deoparte și se adaugă untul prin frecare. Se opresc 10 linguri pentru glazură.",
       "Când se răcorește crema, se pun pe rând gălbenușurile, apoi bicarbonatul, esența și făina. Albușurile se bat spumă și se adaugă."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-chinezeasca",
@@ -1384,13 +1400,14 @@ const retete = [
       "400 g zahăr",
       "200 g unt",
       "6 ouă",
-      "2 L cacao",
+      "2 linguri de cacao",
       "100 g făină"
     ],
     "preparare": [
       "Se amestecă untul cu 200 g zahăr, apoi albușurile spumă, nuca, cacaua și făina. Se toarnă în tavă și se dă la cuptor 10 minute.",
       "Gălbenușurile se freacă cu celelalte 200 g zahăr și se întind deasupra."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-televizor",
@@ -1401,18 +1418,19 @@ const retete = [
       "vechi-8"
     ],
     "ingrediente": [
-      "Foaia I: 12 L lapte",
-      "12 L zahăr",
-      "12 L ulei",
+      "Foaia I: 12 linguri de lapte",
+      "12 linguri de zahăr",
+      "12 linguri de ulei",
       "1 ou",
-      "1 L cacao",
+      "1 lingură de cacao",
       "1 praf de copt",
       "Făină cât cuprinde",
       "Foaia II: 4 ouă",
       "1 cană făină",
       "1 cană zahăr",
       "Cremă la alegere"
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "cozonac-cu-coaja-de-portocala",
@@ -1448,28 +1466,28 @@ const retete = [
       "vechi-32"
     ],
     "ingrediente": [
-      "Aluat: 9 L zahăr",
+      "Aluat: 9 linguri de zahăr",
       "1 ou",
-      "9 L apă",
+      "9 linguri de apă",
       "1 L bicarbonat",
-      "5 L ulei",
+      "5 linguri de ulei",
       "Sare",
       "Făină cât cuprinde",
       "Cremă: 1 cană zahăr",
       "1 pachet margarină",
-      "9 L făină",
+      "9 linguri de făină",
       "½ l lapte",
       "Glazură: ½ pachet margarină",
-      "2 L cacao",
+      "2 linguri de cacao",
       "1 cană zahăr",
-      "3 L apă"
+      "3 linguri de apă"
     ],
     "preparare": [
-      "Se ard 5 L zahăr până la culoarea cărămizie. Se adaugă apa și restul de zahăr, se fierbe și se lasă la răcit. Se pune făină cât cuprinde pentru un aluat potrivit, de trei foi.",
+      "Se ard 5 linguri de zahăr până la culoarea cărămizie. Se adaugă apa și restul de zahăr, se fierbe și se lasă la răcit. Se pune făină cât cuprinde pentru un aluat potrivit, de trei foi.",
       "Pentru cremă se arde o cană de zahăr până la culoarea caramel. Se adaugă margarina și făina amestecată cu laptele, turnată câte puțin, la foc mic până se omogenizează. Se întinde crema fierbinte pe foi.",
       "Ingredientele pentru glazură se fierb."
     ],
-    "nota": "În Rețetar vechi, „9 linguri” de zahăr la aluat confirmă sensul abrevierii „L” pentru acel rând."
+    "nota": "În Rețetarul vechi apare „9 linguri” scris complet. Am citit în același fel măsurile asemănătoare din rețetă. La bicarbonat, mărimea lingurii rămâne neclară."
   },
   {
     "id": "alba-ca-zapada-foi-pe-dosul-tavii",
@@ -1480,9 +1498,9 @@ const retete = [
     ],
     "ingrediente": [
       "3 ouă",
-      "9 L zahăr",
-      "9 L ulei",
-      "9 L lapte",
+      "9 linguri de zahăr",
+      "9 linguri de ulei",
+      "9 linguri de lapte",
       "1 l amoniac",
       "Vanilie",
       "Făină cât cuprinde"
@@ -1503,14 +1521,15 @@ const retete = [
       "600 g făină",
       "230 ml lapte",
       "2 ouă",
-      "1 L miere",
+      "1 lingură de miere",
       "10 g drojdie uscată",
       "1 l sare",
       "50 g unt"
     ],
     "preparare": [
       "Se coace la 180°C timp de 20–35 minute."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "carnati",
@@ -1623,10 +1642,11 @@ const retete = [
       "300 g biscuiți digestivi",
       "100 g unt",
       "500 g mascarpone",
-      "300 cremă de brânză [unitate nescrisă]",
+      "500 g cremă de brânză",
       "Esență de vanilie",
       "100 g zahăr pudră"
-    ]
+    ],
+    "nota": "Cifra de la începutul rândului pare 500. Am dedus gramele din măsura mascarpone-ului de pe rândul anterior."
   },
   {
     "id": "smantanel-cu-foi-de-nuca",
@@ -1637,7 +1657,7 @@ const retete = [
     ],
     "ingrediente": [
       "Foi: 200 g nucă",
-      "250 făină [unitate nescrisă]",
+      "250 g făină",
       "125 g zahăr",
       "100 g miere",
       "1 plic zahăr vanilat",
@@ -1654,7 +1674,8 @@ const retete = [
     ],
     "preparare": [
       "Din aluat se fac 3 foi."
-    ]
+    ],
+    "nota": "Gramele sunt deduse din celelalte măsuri ale foii, 200 g nucă și 125 g zahăr."
   },
   {
     "id": "tarta-cu-fructe",
@@ -1665,14 +1686,15 @@ const retete = [
     ],
     "ingrediente": [
       "4 ouă",
-      "12 L zahăr",
-      "10 L lapte",
-      "15 L făină",
-      "9 L ulei",
+      "12 linguri de zahăr",
+      "10 linguri de lapte",
+      "15 linguri de făină",
+      "9 linguri de ulei",
       "1 praf de copt",
       "Esență",
       "Fructe"
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "dulceata-de-ardei-iuti",
@@ -1737,12 +1759,13 @@ const retete = [
     "ingrediente": [
       "2 kg gutui (aprox. 1.200 g după curățare)",
       "1 kg zahăr",
-      "1.300 apă [unitate nescrisă]",
+      "1,3 l apă",
       "Zeama de la 1 lămâie mare"
     ],
     "preparare": [
       "Se fierb puțin apa și zahărul, apoi se pun gutuile și zeama de lămâie. Timp de fierbere la foc moderat: 2 ore. Ies 2 borcane de 800 g."
-    ]
+    ],
+    "nota": "În manuscris scrie «1.300 apă». Am interpretat cantitatea ca 1.300 ml, după proporțiile siropului."
   },
   {
     "id": "zacusca-de-bureti",
@@ -1809,15 +1832,16 @@ const retete = [
     ],
     "ingrediente": [
       "5 ouă",
-      "6 L zahăr, cu mențiunea „+ dacă trebuie”",
-      "5 L făină",
+      "6 linguri de zahăr, cu mențiunea „+ dacă trebuie”",
+      "5 linguri de făină",
       "500 ml lapte",
       "Esență de vanilie",
       "100 g unt"
     ],
     "preparare": [
       "Se freacă ouăle cu zahărul. Când fierbe laptele, se pun oul, zahărul și făina. Când e gata se pune untul."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "salata-de-toamna-cu-bureti",
@@ -1949,13 +1973,14 @@ const retete = [
     ],
     "ingrediente": [
       "4 ouă",
-      "12 L zahăr",
-      "2 zahăr vanilat [unitate nescrisă]",
-      "10 L lapte",
-      "15 L făină",
-      "8 L ulei [cifră de verificat]",
+      "12 linguri de zahăr",
+      "2 plicuri de zahăr vanilat",
+      "10 linguri de lapte",
+      "15 linguri de făină",
+      "8 linguri de ulei [cifră de verificat]",
       "1 praf de copt"
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. Plicurile sunt deduse din alte rețete ale caietului care scriu măsura complet."
   },
   {
     "id": "prajitura-zmeurica",
@@ -1968,13 +1993,13 @@ const retete = [
     ],
     "ingrediente": [
       "Blat: 4 linguri zahăr",
-      "2 făină",
-      "2 cacao",
+      "2 linguri de făină",
+      "2 linguri de cacao",
       "4 ouă",
       "½ praf de copt",
       "Mousse de fructe: 250 g zmeură",
       "150 g zahăr",
-      "150 smântână pentru frișcă [unitate nescrisă]",
+      "150 ml smântână pentru frișcă",
       "50 g zahăr pudră",
       "10 g gelatină",
       "50 ml apă",
@@ -1997,7 +2022,8 @@ const retete = [
       "Pentru mousse-ul de ciocolată se încălzește smântâna până fierbe, se pune gelatina și se topește ciocolata în compoziție. Se pune în forme.",
       "Pentru blat se bat albușurile cu zahărul. Se amestecă gălbenușurile cu praful de copt. Se combină, se pune făina cu cacao și se coace la 170°C. Se însiropează cu apă, zahăr și esență de rom. Blaturile se taie rotund și se pun în forme.",
       "Se încălzește frișca și se topește ciocolata în ea. Se răcește glazura până e cremoasă și nu se scurge pe prăjituri."
-    ]
+    ],
+    "nota": "Măsura pentru făină și cacao urmează primul element al blatului, „4 linguri zahăr”. Mililitrii pentru smântână sunt deduși."
   },
   {
     "id": "cornulete-cu-osanza-haiosi",
@@ -2016,13 +2042,13 @@ const retete = [
       "1 gălbenuș",
       "125 g oțet",
       "Esență",
-      "600 osânză crudă [unitate nescrisă]",
+      "600 g osânză crudă",
       "400 g făină pentru osânză"
     ],
     "preparare": [
       "Aluatul se împarte în trei și se împachetează cu osânză. Osânza crudă se dă pe mașină și, cu făina, se împarte în trei bile."
     ],
-    "nota": "În primul caiet apar 800 g făină pentru aluat. În Rețete adiacente prima cifră pare 9."
+    "nota": "În primul caiet apar 800 g făină pentru aluat. În Rețete adiacente prima cifră pare 9. Gramele pentru osânză sunt deduse din proporția față de cele 400 g de făină."
   },
   {
     "id": "saratele-cu-branza-si-margarina",
@@ -2067,15 +2093,15 @@ const retete = [
       41
     ],
     "ingrediente": [
-      "750 făină",
-      "450 apă",
+      "750 g făină",
+      "450 ml apă",
       "1 ou",
       "18 g drojdie verde sau drojdie uscată [cantitate corectată]",
       "Sare",
       "Zahăr",
-      "3–4 L ulei"
+      "3–4 linguri de ulei"
     ],
-    "nota": "Unitățile la făină și apă nu sunt trecute. Cantitatea de drojdie uscată este rescrisă."
+    "nota": "Am dedus unitățile din proporția aluatului și greutatea pâinii din titlu. Cantitatea de drojdie uscată este rescrisă."
   },
   {
     "id": "aluat-de-pizza",
@@ -2085,7 +2111,7 @@ const retete = [
       41
     ],
     "ingrediente": [
-      "Făină, notată „0,560 g”",
+      "560 g făină",
       "330–350 ml apă",
       "5 g drojdie uscată",
       "Sare",
@@ -2093,7 +2119,8 @@ const retete = [
     ],
     "preparare": [
       "În nota din paranteză se scade din apă dacă se pune ou sau iaurt."
-    ]
+    ],
+    "nota": "Am interpretat „0,560” drept 0,560 kg, după cele 330–350 ml de apă."
   },
   {
     "id": "polonezi",
@@ -2109,13 +2136,13 @@ const retete = [
       "400 g zahăr",
       "240 g Korent [grafie din caiet]",
       "20 g sare",
-      "Apă, notată „1500 L”",
+      "1,5 l apă",
       "200 g margarină"
     ],
     "preparare": [
       "Aluatul se împarte în trei și se împachetează cu margarina."
     ],
-    "nota": "Unitatea scrisă la apă este neclară."
+    "nota": "În caiet apare „1500 L”. Am interpretat cantitatea drept 1.500 ml pentru cele 3 kg de făină."
   },
   {
     "id": "baclava",
@@ -2131,18 +2158,19 @@ const retete = [
       "10 g ameliorator",
       "0,500 L apă",
       "Oțet",
-      "300 nucă [unitate nescrisă]",
+      "300 g nucă",
       "100 g pesmet",
       "Amidon",
-      "600–700 ulei [unitate nescrisă]",
-      "Sirop: 1 kg [în caiet fără ingredient]",
-      "500 apă [unitate nescrisă]",
+      "600–700 ml ulei",
+      "Sirop: 1 kg zahăr",
+      "500 ml apă",
       "O mână de glucoză",
       "Esență de rom"
     ],
     "preparare": [
       "Se turează cu amidon și se pune amidon și printre foi."
-    ]
+    ],
+    "nota": "La sirop, „1 kg” e notat fără ingredient. Am completat „zahăr” din asocierea cu apa, glucoza și esența. Unitățile pentru nucă, ulei și apă sunt deduse."
   },
   {
     "id": "biscuiti-spritati",
@@ -2155,12 +2183,13 @@ const retete = [
     "ingrediente": [
       "700 g făină",
       "4 ouă",
-      "400 zahăr [unitate nescrisă]",
-      "400 untură [unitate nescrisă]",
+      "400 g zahăr",
+      "400 g untură",
       "Sare",
       "Vanilie",
       "½ praf de copt"
-    ]
+    ],
+    "nota": "Gramele sunt deduse din măsura făinii, de 700 g."
   },
   {
     "id": "salata-de-piept-de-pui-cu-ananas",
@@ -2197,14 +2226,14 @@ const retete = [
     ],
     "ingrediente": [
       "3 ouă",
-      "5 L zahăr",
-      "5 L ulei",
-      "5 L făină",
+      "5 linguri de zahăr",
+      "5 linguri de ulei",
+      "5 linguri de făină",
       "Un praf de sare",
       "½ plic praf de copt",
       "Sirop: 350 ml apă",
       "1 fiolă esență de rom",
-      "5 L zahăr",
+      "5 linguri de zahăr",
       "600 g frișcă",
       "Dulceață de căpșuni sau altă dulceață roșie"
     ],
@@ -2212,7 +2241,8 @@ const retete = [
       "Se bat albușurile cu sarea, apoi cu zahărul. Gălbenușurile se amestecă cu uleiul, apoi se mixează tot. Se cerne făina cu praful de copt peste compoziție.",
       "Se pun câte două linguri mari în forme unse și tapetate. Se coc în cuptorul preîncălzit la 180°C, 20–25 minute, până se rumenesc puțin. Se scot reci din forme.",
       "Se bagă în sirop 2 secunde, altfel se rup. Se taie căpăcelul și se pune frișca. Pe căpăcel se pune dulceața."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "ciabatta-cu-masline",
@@ -2293,8 +2323,8 @@ const retete = [
     ],
     "ingrediente": [
       "500 g aripioare secționate",
-      "2 L ulei de măsline",
-      "2 L miere",
+      "2 linguri de ulei de măsline",
+      "2 linguri de miere",
       "50 g sos de soia",
       "1 l boia de ardei dulce",
       "330 ml bere",
@@ -2304,7 +2334,8 @@ const retete = [
     ],
     "preparare": [
       "Se pun toate în tigaie cu capac, până se face sos."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "paine-doane",
@@ -2359,14 +2390,14 @@ const retete = [
       "3,500 kg făină",
       "1,700 L apă",
       "50 g sare",
-      "50 ameliorator [unitate nescrisă]",
+      "50 g ameliorator",
       "4 linguri oțet",
       "Margarină pentru împachetat"
     ],
     "preparare": [
       "Se împachetează cu margarină."
     ],
-    "nota": "Notația cantității de margarină este neclară. În Rețete adiacente apare „300 g la 1 kg aluat”."
+    "nota": "Notația cantității de margarină este neclară. În Rețete adiacente apare „300 g la 1 kg aluat”. Gramele pentru ameliorator sunt deduse și din rețeta aluatului danez de pe aceeași pagină."
   },
   {
     "id": "aluat-danez",
@@ -2446,12 +2477,13 @@ const retete = [
       "½ căpșuni [unitate nescrisă]",
       "250 g zahăr pudră",
       "3 ouă",
-      "3 L lapte praf",
+      "3 linguri de lapte praf",
       "Puțină apă"
     ],
     "preparare": [
       "Fructele, zahărul și albușurile se bat bine spumă. Laptele se desface cu puțină apă și se adaugă gălbenușurile. Se amestecă totul și se dă la congelator."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-mariuta",
@@ -2462,27 +2494,28 @@ const retete = [
       "vechi-37"
     ],
     "ingrediente": [
-      "Foi: 20 L făină",
-      "6 L zahăr pudră",
+      "Foi: 20 linguri de făină",
+      "6 linguri de zahăr pudră",
       "100 g unt",
       "3 gălbenușuri",
       "1 praf de copt stins cu lapte",
       "Cremă: una dintre foi",
       "Puțin lapte",
       "Praf de vanilie",
-      "2 L cacao",
-      "2 L gem",
-      "6 L zahăr pudră",
+      "2 linguri de cacao",
+      "2 linguri de gem",
+      "6 linguri de zahăr pudră",
       "100 g unt",
       "Glazură: albușurile rămase",
-      "6 L zahăr",
+      "6 linguri de zahăr",
       "Ciocolată rasă"
     ],
     "preparare": [
       "Se frământă totul și se împarte în trei foi.",
       "O foaie se fărâmițează și se pune în puțin lapte cu vanilie. Se amestecă și cu cacao, gem, zahăr pudră și unt. Se freacă bine crema și se umplu foile.",
-      "Se bat albușurile spumă cu cele 6 L de zahăr, se întind peste prăjitură și se rade ciocolată."
-    ]
+      "Se bat albușurile spumă cu cele 6 linguri de zahăr, se întind peste prăjitură și se rade ciocolată."
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-cu-visine",
@@ -2535,7 +2568,7 @@ const retete = [
     "ingrediente": [
       "1 cană zahăr",
       "1 cană făină",
-      "3 L cacao",
+      "3 linguri de cacao",
       "1 cană lapte",
       "50 g ulei",
       "Esență",
@@ -2545,7 +2578,8 @@ const retete = [
     "preparare": [
       "Se amestecă zahărul, făina și cacaua. Se adaugă laptele amestecând continuu, ca să nu se facă cocoloașe. Apoi se pun uleiul, esența, bicarbonatul și cele două ouă bătute bine.",
       "Se pune în tava mică de aragaz unsă și tapetată cu făină. Pentru tava mare se dublează totul."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "tarta-rasturnata-cu-mere",
@@ -2577,13 +2611,13 @@ const retete = [
     ],
     "ingrediente": [
       "Blat: 7 ouă",
-      "14 L zahăr",
-      "5 L făină",
-      "2 L cacao",
+      "14 linguri de zahăr",
+      "5 linguri de făină",
+      "2 linguri de cacao",
       "Praf de copt stins",
       "Unt pentru tavă",
       "Cremă: 2–3 ouă",
-      "5 L amidon alimentar",
+      "5 linguri de amidon alimentar",
       "250 g zahăr",
       "500 g lapte",
       "Vanilie",
@@ -2689,7 +2723,7 @@ const retete = [
     "ingrediente": [
       "Cremă: 1 ou",
       "100 g zahăr",
-      "3 L cacao",
+      "3 linguri de cacao",
       "1 pachet unt",
       "Câteva stafide",
       "Foaie: 250 g nucă",
@@ -2699,7 +2733,8 @@ const retete = [
     "preparare": [
       "Se fierb oul și zahărul un clocot. Se adaugă cacaua și se mai dă un clocot. După răcire se pune untul, se mixează și se adaugă stafidele.",
       "Separat se amestecă nuca, zahărul și albușul sau albușurile. Se întinde o foaie, se pune crema, se rulează pe o pungă și se pune la frigider."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "inghetata-de-vanilie",
@@ -2710,14 +2745,15 @@ const retete = [
     ],
     "ingrediente": [
       "1 l lapte",
-      "4 L amidon alimentar",
+      "4 linguri de amidon alimentar",
       "4–5 ouă",
-      "7 L zahăr",
+      "7 linguri de zahăr",
       "1 zahăr vanilat"
     ],
     "preparare": [
       "Se amestecă laptele rece cu amidonul și gălbenușurile, se pune pe foc până se îngroașă, apoi se răcește. Se bat albușurile cu zahărul ca pentru bezele și se amestecă în compoziție. Se pune vanilia și se dă la congelator."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "inghetata-de-capsuni-cu-smantana",
@@ -2730,12 +2766,13 @@ const retete = [
     "ingrediente": [
       "400 g smântână",
       "5 ouă",
-      "8 L zahăr",
+      "8 linguri de zahăr",
       "1 cană căpșuni"
     ],
     "preparare": [
-      "Se bat 3 linguri zahăr cu smântâna, 3 L cu albușurile și 2 L cu gălbenușurile. Se amestecă toate și se dă la congelator."
-    ]
+      "Se bat 3 linguri zahăr cu smântâna, 3 linguri cu albușurile și 2 linguri cu gălbenușurile. Se amestecă toate și se dă la congelator."
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "budinca-cu-mere",
@@ -2795,11 +2832,11 @@ const retete = [
     "ingrediente": [
       "Foi: 3 ouă",
       "1 pachet unt",
-      "9 L zahăr",
+      "9 linguri de zahăr",
       "Făină cât cuprinde",
       "Cremă: 1½ l lapte",
       "250 g zahăr",
-      "4 L rase făină",
+      "4 linguri rase de făină",
       "Cacao",
       "Puțină sare",
       "Esență de rom"
@@ -2818,9 +2855,9 @@ const retete = [
     ],
     "ingrediente": [
       "1 kg făină de mălai",
-      "3 L untură",
+      "3 linguri de untură",
       "½ l lapte",
-      "3 L zahăr",
+      "3 linguri de zahăr",
       "2 ouă",
       "1 l bicarbonat",
       "Iaurt cât să iasă ca pentru pandișpan",
@@ -2828,7 +2865,8 @@ const retete = [
     ],
     "preparare": [
       "Se udă mălaiul, apoi se adaugă laptele fierbinte, zahărul, ouăle, bicarbonatul și iaurtul. Se dă la cuptor. Când este aproape gata se pune smântână și zahăr, ca să se înmoaie crusta."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "fursecuri-cu-crema-de-nuca",
@@ -2844,9 +2882,9 @@ const retete = [
       "2½ L unt",
       "4 albușuri",
       "150 g nuci tăiate fin",
-      "1 L cacao",
-      "Cremă: 6 L rase de unt",
-      "2 L zahăr",
+      "1 lingură de cacao",
+      "Cremă: 6 linguri rase de unt",
+      "2 linguri de zahăr",
       "Nuci tăiate [cantitate neclară]",
       "3 gălbenușuri"
     ],
@@ -2915,14 +2953,15 @@ const retete = [
       "Roșii",
       "Pătrunjel",
       "Gogoșari",
-      "2 L bulion",
+      "2 linguri de bulion",
       "1 pahar apă",
       "Un vârf de linguriță piper"
     ],
     "preparare": [
       "Se înmoaie pâinea în lapte și se așază în tavă. Se presară bucățele de salam și brânză rasă, apoi se toarnă ouăle bătute. Se ornează cu ardei, roșii, pătrunjel și gogoșari.",
       "Se notează un sos de bulion cu apă și piper."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "secretele-brutariei",
@@ -2955,11 +2994,11 @@ const retete = [
       "1 ou",
       "50 g unt",
       "200 g lapte",
-      "2 L miere",
+      "2 linguri de miere",
       "2 prafuri de copt",
       "300 g făină",
       "Pentru sirop: 250 g zahăr",
-      "6 L lapte",
+      "6 linguri de lapte",
       "30 g cacao",
       "200 g unt",
       "Nucă"
@@ -2967,7 +3006,8 @@ const retete = [
     "preparare": [
       "Se freacă zahărul cu oul și untul până devine omogen. Se adaugă laptele cald, mierea, praful de copt și făina. Se pune în tavă unsă și tapetată. Se taie pătrățele și se răcește.",
       "Pentru sirop se amestecă ingredientele, se dau câteva clocote și se răcesc. Pătrățelele se dau prin sirop și prin nucă."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "tantarele",
@@ -3012,13 +3052,14 @@ const retete = [
     ],
     "ingrediente": [
       "2 ouă",
-      "7 L ulei",
-      "7 L zahăr",
-      "7 L lapte",
+      "7 linguri de ulei",
+      "7 linguri de zahăr",
+      "7 linguri de lapte",
       "Amoniac stins",
       "Esență",
       "Făină cât cuprinde"
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "dobos",
@@ -3029,21 +3070,22 @@ const retete = [
     ],
     "ingrediente": [
       "Foi: 1 ou",
-      "6 L zahăr",
+      "6 linguri de zahăr",
       "60 g untură",
       "10 g amoniac",
-      "10 L lapte fiert",
+      "10 linguri de lapte fiert",
       "Făină cât cuprinde",
-      "Cremă: 4 L făină",
+      "Cremă: 4 linguri de făină",
       "½ kg zahăr",
-      "500 lapte [unitate nescrisă]",
+      "500 ml lapte",
       "½ pachet unt",
       "200 g zahăr pudră"
     ],
     "preparare": [
       "Se freacă bine, se adaugă laptele și făina. Se fac două foi, coapte pe dosul tăvii.",
       "Pentru cremă se amestecă laptele și făina și se fierb până scad. Untul se freacă cu zahărul până devine spumă."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. Mililitrii pentru lapte sunt deduși din compoziția cremei."
   },
   {
     "id": "prajitura-de-post-cu-gem-sau-mere",
@@ -3055,13 +3097,14 @@ const retete = [
     "ingrediente": [
       "1 pachet margarină",
       "3 L oțet",
-      "2 L apă",
+      "2 linguri de apă",
       "Făină",
       "Gem sau mere"
     ],
     "preparare": [
       "Se fac două foi, se pune între ele gem sau mere și se dau la copt."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "crema-de-tort-in-trei-parti",
@@ -3072,7 +3115,7 @@ const retete = [
     ],
     "ingrediente": [
       "4 ouă",
-      "½ lapte [unitate nescrisă]",
+      "½ l lapte",
       "2 prafuri vanilie",
       "1 lămâie",
       "1 pachet unt",
@@ -3085,7 +3128,8 @@ const retete = [
     "preparare": [
       "Se bat ouăle cu 200 g zahăr, apoi se pune șarlota făcută cu laptele. Se freacă untul cu celelalte 200 g zahăr. Se amestecă totul pe baie marină.",
       "După ce se întărește se împarte crema în trei. În caiet sunt notate nuca, cacaua sau ciocolata și coaja de lămâie."
-    ]
+    ],
+    "nota": "„½ lapte” este interpretat drept o jumătate de litru, după proporțiile cremei cu șarlotă."
   },
   {
     "id": "fursecuri-fragede-umplute-cu-crema",
@@ -3121,15 +3165,16 @@ const retete = [
     "ingrediente": [
       "300 g zahăr",
       "2 gălbenușuri",
-      "1 L cacao",
-      "1 L făină",
+      "1 lingură de cacao",
+      "1 lingură de făină",
       "3 pahare lapte",
       "Frișcă pentru servire"
     ],
     "preparare": [
       "Se freacă zahărul cu ouăle, se adaugă făina, cacaua și laptele, apoi se fierbe la foc moale până se îngroașă.",
       "Se pune la congelator și se servește cu frișcă."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-cu-glazura-si-dulceata-de-visine",
@@ -3142,21 +3187,22 @@ const retete = [
       "Foi: 200 g unt",
       "200 g zahăr",
       "4 gălbenușuri",
-      "5 L lapte",
+      "5 linguri de lapte",
       "500 g făină",
       "Cremă: una dintre foi",
       "100 g lapte călduț",
-      "3 L dulceață de vișine",
+      "3 linguri de dulceață de vișine",
       "150 g zahăr pudră",
       "100 g unt",
-      "2–3 L cacao",
+      "2–3 linguri de cacao",
       "Glazură: 4 albușuri",
       "200 g zahăr pudră"
     ],
     "preparare": [
       "Se fac trei foi și se coc pe dosul tăvii. Pentru cremă se frământă una dintre foi cu laptele călduț, dulceața, zahărul, untul și cacaua.",
       "Albușurile pentru glazură se freacă cu zahărul pudră și se bat bine până se îngroașă."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "diplomat-cu-biscuiti-si-nuci",
@@ -3170,7 +3216,7 @@ const retete = [
       "5 ouă",
       "1 pachet unt",
       "300 g zahăr pudră",
-      "2 L cacao",
+      "2 linguri de cacao",
       "500 g biscuiți",
       "Esență",
       "200 g nuci măcinate",
@@ -3214,8 +3260,8 @@ const retete = [
       "vechi-21"
     ],
     "ingrediente": [
-      "1 L unt",
-      "1 L grăsime",
+      "1 lingură de unt",
+      "1 lingură de grăsime",
       "2 ouă",
       "Bicarbonat",
       "½ păhărel zahăr",
@@ -3226,7 +3272,8 @@ const retete = [
     ],
     "preparare": [
       "Se întinde o foaie și se pune gem deasupra. Se pudrează cu zahăr sau se oprește o bucată de aluat, se frământă cu făină și se rade deasupra."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "crema-de-unt-si-vanilie",
@@ -3236,17 +3283,17 @@ const retete = [
       "vechi-21"
     ],
     "ingrediente": [
-      "250 zahăr [unitate nescrisă]",
+      "250 g zahăr",
       "1 pachet unt",
       "100 g lapte",
-      "1 L făină",
+      "1 lingură de făină",
       "1 ou",
       "Vanilie"
     ],
     "preparare": [
       "Se amestecă făina, vanilia și laptele, apoi se pun pe foc până scad bine. Separat se bate zahărul cu untul. După ce se răcește, se amestecă crema cu untul."
     ],
-    "nota": "Oul este în lista de ingrediente, fără pas dedicat."
+    "nota": "Oul este în lista de ingrediente, fără pas dedicat. Gramele sunt deduse din proporțiile cremei."
   },
   {
     "id": "alba-ca-zapada-cu-crema-de-lamaie",
@@ -3257,21 +3304,22 @@ const retete = [
     ],
     "ingrediente": [
       "Foi: 2 ouă",
-      "5 L apă",
-      "5 L zahăr",
-      "5 L ulei",
+      "5 linguri de apă",
+      "5 linguri de zahăr",
+      "5 linguri de ulei",
       "1 l amoniac",
       "Făină cât cuprinde",
-      "Cremă: ½ lapte [unitate nescrisă]",
+      "Cremă: ½ l lapte",
       "Coaja de la 2 lămâi",
-      "1–2 L făină",
+      "1–2 linguri de făină",
       "350 g zahăr",
       "Zeamă de lămâie",
       "50 g unt"
     ],
     "preparare": [
       "Aluatul se împarte în patru părți egale, coapte pe dosul tăvii. Când se îngroașă crema se pune zeama de lămâie și la urmă untul."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. „½ lapte” este interpretat drept o jumătate de litru, după proporțiile cremei."
   },
   {
     "id": "prajitura-cu-branza-si-lapte-batut",
@@ -3282,8 +3330,8 @@ const retete = [
     ],
     "ingrediente": [
       "3 ouă",
-      "10 L zahăr",
-      "10 L ulei",
+      "10 linguri de zahăr",
+      "10 linguri de ulei",
       "1 căniță lapte bătut",
       "1 l amoniac",
       "Făină cât cuprinde",
@@ -3373,18 +3421,19 @@ const retete = [
       "Bezea: 4 albușuri",
       "1 cană zahăr",
       "Aluat: 180 g unt",
-      "1 L apă",
+      "1 lingură de apă",
       "1 gălbenuș",
-      "3 L făină",
+      "3 linguri de făină",
       "Cremă: 100 g margarină",
-      "3 L zahăr pudră",
+      "3 linguri de zahăr pudră",
       "2 gălbenușuri",
       "Nucă măcinată"
     ],
     "preparare": [
       "Se face glazura din albușuri și zahăr. Aluatul se întinde în foi și se taie cu paharul. Se pun formele în tavă tapetată cu făină și se pune bezea deasupra fiecăreia.",
       "Se umplu două câte două cu cremă și se dau prin nucă măcinată."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "tort-cu-crema-de-lapte-si-zahar-ars",
@@ -3395,17 +3444,18 @@ const retete = [
     ],
     "ingrediente": [
       "Blat: 5 ouă",
-      "5 L zahăr",
-      "5 L ulei",
-      "5 L făină",
+      "5 linguri de zahăr",
+      "5 linguri de ulei",
+      "5 linguri de făină",
       "1 praf de copt",
-      "Cremă: „1 litru 200 gr.” lapte",
+      "Cremă: aprox. 1,2 l lapte",
       "12 ouă",
-      "1 L făină",
+      "1 lingură de făină",
       "Zahăr vanilat",
       "Esență",
-      "12 L zahăr, dintre care 4 L se ard"
-    ]
+      "12 linguri de zahăr, dintre care 4 linguri se ard"
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. „1 litru 200 gr. lapte” a fost redat ca aproximativ 1,2 litri."
   },
   {
     "id": "salam-de-biscuiti-cu-rahat",
@@ -3419,7 +3469,7 @@ const retete = [
       "1 kg biscuiți",
       "1 kg rahat",
       "½ pachet margarină",
-      "2–3 L cacao",
+      "2–3 linguri de cacao",
       "O mână de nuci tăiate",
       "1 pahar zahăr",
       "1 pahar apă",
@@ -3429,7 +3479,8 @@ const retete = [
     "preparare": [
       "Se fierb bucățelele de rahat cu zahărul și apa. Când se topește o parte bună din rahat, se adaugă margarina, cacaua, esența, nuca tăiată și biscuiții fărâmați.",
       "Se formează și se dă prin pesmet din circa 10 biscuiți, apoi prin zahăr pudră."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "cascaval-de-casa",
@@ -3479,33 +3530,34 @@ const retete = [
       "vechi-27"
     ],
     "ingrediente": [
-      "Foi: 8 L zahăr pentru ars",
-      "8 L apă",
-      "Încă 8 L zahăr",
-      "8 L ulei",
+      "Foi: 8 linguri de zahăr pentru ars",
+      "8 linguri de apă",
+      "Încă 8 linguri de zahăr",
+      "8 linguri de ulei",
       "2 ouă",
       "1 l amoniac",
       "1 l bicarbonat",
       "Lapte fierbinte",
       "Făină cât cuprinde",
       "Ulei pentru tavă",
-      "Cremă: 750 lapte [unitate nescrisă]",
-      "4 L făină",
-      "4 L zahăr",
+      "Cremă: 750 ml lapte",
+      "4 linguri de făină",
+      "4 linguri de zahăr",
       "3 ouă",
       "Arome",
       "½ pachet unt",
-      "Glazură: 4 L zahăr",
-      "1 L apă",
-      "2 L cacao",
+      "Glazură: 4 linguri de zahăr",
+      "1 lingură de apă",
+      "2 linguri de cacao",
       "½ pachet unt"
     ],
     "preparare": [
-      "Se ard 8 L zahăr și se sting cu apa. Se fierbe până se dizolvă și se adaugă celelalte 8 L zahăr și uleiul. După ce se răcorește se pun ouăle, amoniacul și bicarbonatul stinse cu lapte fierbinte. Se pune făină cât cuprinde.",
+      "Se ard 8 linguri de zahăr și se sting cu apa. Se fierbe până se dizolvă și se adaugă celelalte 8 linguri de zahăr și uleiul. După ce se răcorește se pun ouăle, amoniacul și bicarbonatul stinse cu lapte fierbinte. Se pune făină cât cuprinde.",
       "Se fac foi subțiri, coapte pe dosul tăvii unse cu ulei.",
       "Crema se ține pe foc mic, amestecând cu telul până se îngroașă. Se adaugă untul și se mai amestecă puțin.",
       "Ingredientele glazurii se pun la foc mic, se freacă cu untul și se acoperă tortul cât glazura este fierbinte."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. Mililitrii sunt deduși din compoziția cremei."
   },
   {
     "id": "ghiveci",
@@ -3566,7 +3618,7 @@ const retete = [
       "20 g cacao",
       "Rom",
       "Cremă: 3 ouă",
-      "3 L apă",
+      "3 linguri de apă",
       "50 g cacao",
       "200 g zahăr",
       "250 g unt",
@@ -3580,7 +3632,8 @@ const retete = [
     "preparare": [
       "Se bat albușurile spumă. Se adaugă zahărul și o lingură de rom și se bat până spuma nu cade de pe tel. Se pun gălbenușurile, apoi făina amestecată cu cacaua. Se amestecă ușor.",
       "Se pune în cratiță unsă cu margarină și tapetată cu făină. Se coace 20 minute fără să se deschidă cuptorul. Se barotează cu nucă."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "arici-cu-cacao",
@@ -3595,7 +3648,7 @@ const retete = [
       "250 g făină",
       "200 ml lapte",
       "1 praf de copt",
-      "2 L cacao",
+      "2 linguri de cacao",
       "Cremă: 1 pachet unt",
       "50 g cacao",
       "Lapte [cantitate neclară]",
@@ -3603,7 +3656,8 @@ const retete = [
     ],
     "preparare": [
       "Se face o cocă și se pune în tavă unsă și tapetată cu făină. Ingredientele cremei se amestecă și se fierb 10 minute."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "rulada-cu-biscuiti-si-cocos",
@@ -3617,16 +3671,17 @@ const retete = [
       "½ kg biscuiți cu cacao",
       "150 g unt",
       "150 g zahăr [corectură la unitate]",
-      "150 apă [unitate nescrisă]",
-      "2 L cacao",
+      "150 ml apă",
+      "2 linguri de cacao",
       "Cremă: ¾ pachet unt",
       "150 g zahăr pudră",
-      "3 L cu vârf nucă de cocos"
+      "3 linguri cu vârf de nucă de cocos"
     ],
     "preparare": [
       "Se zdrobesc biscuiții cu sucitorul. Se fierb apa, zahărul, cacaua și untul și se adaugă biscuiții pisați. După răcire se întinde foaia.",
       "Se pune deasupra crema din unt și zahăr frecat cu nucă de cocos. Se dă la rece."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate. Mililitrii sunt deduși din proporția siropului."
   },
   {
     "id": "pateuri-din-foietaj-cu-branza-sarata",
@@ -3637,7 +3692,7 @@ const retete = [
     ],
     "ingrediente": [
       "1 ou",
-      "2 L ulei",
+      "2 linguri de ulei",
       "1 căniță apă caldă",
       "Sare",
       "Făină cât cuprinde",
@@ -3647,7 +3702,8 @@ const retete = [
     ],
     "preparare": [
       "Margarina se frământă cu făină pentru al doilea aluat. Se fac foi din cele două aluaturi, se suprapun, se rulează strâns și se taie porții. Se unge tava și foaia de deasupra cu ulei. Se pune brânză sărată."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "crema-de-cacao",
@@ -3659,12 +3715,13 @@ const retete = [
     "ingrediente": [
       "1 pachet unt",
       "50 g cacao",
-      "8–10 L lapte",
+      "8–10 linguri de lapte",
       "350 g zahăr"
     ],
     "preparare": [
       "Se fierb 10 minute."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-3-6-9",
@@ -3675,7 +3732,7 @@ const retete = [
     ],
     "ingrediente": [
       "3 ouă",
-      "3 L unt",
+      "3 linguri de unt",
       "3 ceșcuțe lapte",
       "6 ceșcuțe zahăr pudră",
       "9 ceșcuțe făină",
@@ -3686,7 +3743,8 @@ const retete = [
     "preparare": [
       "Se freacă ouăle cu zahărul, apoi cu untul. Se toarnă laptele câte puțin, iar la urmă se adaugă făina cu praful de copt și coaja de lămâie.",
       "Se unge tava mare, se toarnă compoziția și deasupra se așază fructele."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-cu-crema-si-bezea",
@@ -3703,11 +3761,11 @@ const retete = [
       "1 l amoniac sau bicarbonat",
       "150 g margarină",
       "Coajă de lămâie",
-      "Lapte sau 2 L smântână",
+      "Lapte sau 2 linguri de smântână",
       "Cremă: una dintre foi",
       "1 cană lapte rece",
-      "2 L cacao",
-      "2 L gem de caise",
+      "2 linguri de cacao",
+      "2 linguri de gem de caise",
       "200 g unt",
       "Bezea: 4 albușuri",
       "200 g zahăr",
@@ -3716,7 +3774,8 @@ const retete = [
     "preparare": [
       "Se amestecă aluatul, se împarte în trei și se coc trei foi pe dosul tăvii. Una se rupe în bucăți mici și se amestecă cu laptele rece până devine pastă. Se adaugă cacaua, gemul și untul frecat.",
       "Albușurile se bat cu zahărul și zeama de lămâie pe baie de abur."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "prajitura-cu-mere-si-praf-de-copt",
@@ -3780,7 +3839,7 @@ const retete = [
       "200 g margarină",
       "100 g zahăr",
       "1 ou",
-      "1 L smântână",
+      "1 lingură de smântână",
       "Mere",
       "Zahăr după gust pentru mere",
       "Coajă de lămâie",
@@ -3790,7 +3849,8 @@ const retete = [
     "preparare": [
       "Se taie margarina cuburi și se fărâmițează între degete cu făina. Se pun la mijloc oul, zahărul și smântâna. Se frământă până se formează o cocă omogenă, se împarte în două și se întind foile cu mâna, fiind sfărâmicioase.",
       "Se umplu cu mere rase, stoarse și amestecate cu zahăr, coajă de lămâie și scorțișoară. Se poate pune și un strat de gem de caise."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "cornete-cu-frisca",
@@ -3821,13 +3881,13 @@ const retete = [
     "ingrediente": [
       "500 g făină",
       "250 g margarină",
-      "4–5 L zahăr pudră",
+      "4–5 linguri de zahăr pudră",
       "2 gălbenușuri",
-      "4–5 L smântână sau lapte",
+      "4–5 linguri de smântână sau lapte",
       "Coajă de lămâie",
       "Vanilie",
       "Spumă: 2 albușuri",
-      "7–8 L zahăr pudră",
+      "7–8 linguri de zahăr pudră",
       "Zeamă de la ½ lămâie",
       "Un praf vanilie",
       "2–3 bucăți rahat colorat"
@@ -3835,7 +3895,8 @@ const retete = [
     "preparare": [
       "Făina se frământă cu margarina, se adaugă zahărul, gălbenușurile, smântâna sau laptele, coaja de lămâie și vanilia. Se întinde o foaie potrivit de groasă, se taie cu paharul mic.",
       "Se ung fursecurile cu albușurile bătute spumă cu zahăr pudră, zeamă de lămâie și vanilie. La mijloc se așază câte un pătrățel de rahat. Se coc fără să se îngălbenească albușul."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "inghetata-de-cacao-cu-lapte-vanilat",
@@ -3847,7 +3908,7 @@ const retete = [
     ],
     "ingrediente": [
       "3 ouă",
-      "6 L zahăr pudră",
+      "6 linguri de zahăr pudră",
       "2 l cacao",
       "½ l lapte vanilat",
       "Frișcă, facultativ"
@@ -3869,7 +3930,7 @@ const retete = [
       "1½ pahar zahăr pudră",
       "100 g unt",
       "1 kg prune",
-      "2 L smântână",
+      "2 linguri de smântână",
       "2 ouă",
       "½ pahar zahăr",
       "Scorțișoară"
@@ -3877,7 +3938,8 @@ const retete = [
     "preparare": [
       "Se curăță prunele de pielițe și se presară cu zahăr și scorțișoară. Se frământă făina cu zahărul și untul. Foaia groasă de un deget se pune în tava unsă.",
       "Peste foaie se așază prunele. Se toarnă deasupra crema din smântână, gălbenușuri, zahăr și spuma celor două albușuri. Se coace la foc potrivit."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "peste-la-cuptor",
@@ -3967,8 +4029,8 @@ const retete = [
       "1 lingură ulei",
       "Cremă: 3 gălbenușuri",
       "4 linguri cacao",
-      "Zahăr [cantitate neclară]",
-      "5 linguri zahăr [lectură nesigură]",
+      "5 linguri de zahăr [lectură probabilă]",
+      "1 cană mare de lapte (sau apă)",
       "300 g unt",
       "6 linguri făină",
       "Portocale"
@@ -3977,7 +4039,7 @@ const retete = [
       "Pentru blat se freacă albușurile cu zahărul până se fac spumă groasă. Se adaugă gălbenușurile, apoi făina. Se coace la foc potrivit.",
       "În cremă se pun gălbenușurile, cacaua, zahărul și laptele la fiert, amestecând. Se adaugă făina câte două linguri și se amestecă mereu. Se adaugă portocala și se dă la rece. Blaturile se ung cu crema caldă, conform notei."
     ],
-    "nota": "Partea de jos a paginii 40 e ștersă, inclusiv o parte din cantitățile și ordinea ingredientelor pentru cremă."
+    "nota": "Partea de jos a paginii 40 este ștearsă. La cremă se disting „5 linguri” lângă zahăr și „o cană mare de lapte (apă)”."
   },
   {
     "id": "inghetata-de-piersici",
@@ -4055,7 +4117,7 @@ const retete = [
       "1 ou",
       "Vanilie",
       "Umplutură: 1½ kg mere",
-      "4–5 L zahăr",
+      "4–5 linguri de zahăr",
       "½ L scorțișoară [lectură nesigură]",
       "Pesmet",
       "Coajă de lămâie rasă",
@@ -4097,14 +4159,15 @@ const retete = [
       "2 kg făină în total",
       "1 kg osânză crudă dată prin mașina de carne",
       "4 ouă",
-      "4 L smântână",
+      "4 linguri de smântână",
       "Oțet [cantitate neclară]",
       "Sare"
     ],
     "preparare": [
       "Se fac două aluaturi. Primul are 1 kg osânză și 600 g făină. Al doilea are 1.400 făină, 4 ouă, smântână, oțet și sare. Se întinde subțire aluatul al doilea și se întinde primul deasupra cu podul palmei.",
       "Se împăturește și se întinde de trei ori. Se dă la rece 12 ore. Se coace la foc iute, în cuptor încins."
-    ]
+    ],
+    "nota": "În această rețetă, am citit „L” ca lingură sau linguri, după ingredient și cantitate."
   },
   {
     "id": "chec-cu-lapte",
@@ -4149,7 +4212,7 @@ const retete = [
     "ingrediente": [
       "1 cană ulei",
       "¾ cană borș",
-      "1 L zahăr",
+      "1 lingură de zahăr",
       "Sare",
       "Drojdie cât o nucă",
       "Făină",
